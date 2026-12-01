@@ -1,5 +1,12 @@
 (function(){
+const tabs=document.querySelectorAll(".rp-tab"); if(!tabs.length) return;
+function show(t){ tabs.forEach(b=>b.classList.toggle("on",b.dataset.tab===t)); document.getElementById("rp-panel-a").hidden=t!=="a"; document.getElementById("rp-panel-b").hidden=t!=="b"; document.dispatchEvent(new CustomEvent("rp-tab",{detail:t})); }
+tabs.forEach(b=>b.onclick=()=>show(b.dataset.tab));
+if(/^#m/.test(location.hash)) show("b");
+})();
+(function(){
 const META = window.RPMETA||[]; if(!document.getElementById("rp")) return;
+const panelA=document.getElementById("rp").closest(".rp-panel"); const isOn=()=>!panelA||!panelA.hidden; let started=false;
 const root = window.SITE_ROOT || "../";
 const $ = id => document.getElementById(id);
 const esc = s => String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
@@ -10,7 +17,7 @@ const BASKET=["A","B"];
 function loadScript(src){ return new Promise((ok,ko)=>{ const s=document.createElement("script"); s.src=src; s.onload=ok; s.onerror=ko; document.head.appendChild(s); }); }
 function loadImg(src){ return new Promise((ok,ko)=>{ const i=new Image(); i.onload=()=>ok(i); i.onerror=ko; i.src=src; }); }
 async function load(n){
-  n=Math.max(1,Math.min(200,+n||1)); stop(); loadingN=n; $("rp-load").hidden=false; $("rp-n").value=n; history.replaceState(null,"","#l"+n);
+  n=Math.max(1,Math.min(200,+n||1)); stop(); loadingN=n; $("rp-load").hidden=false; $("rp-n").value=n; window.RP_CUR=n; if(isOn()) history.replaceState(null,"","#l"+n);
   try{
     if(!(window.RP&&window.RP[n])) await loadScript(`${root}data/replay/l${pad(n)}.js`);
     const [bg,at]=await Promise.all([loadImg(`${root}assets/replay/l${pad(n)}_bg.jpg`),loadImg(`${root}assets/replay/l${pad(n)}_atlas.webp`)]);
@@ -78,8 +85,10 @@ $("rp-first").onclick=()=>{ stop(); seek(0); }; $("rp-last").onclick=()=>{ stop(
 $("rp-seek").oninput=e=>{ stop(); seek(+e.target.value); };
 $("rp-n").onchange=()=>load($("rp-n").value); $("rp-pl").onclick=()=>load(N-1); $("rp-nl").onclick=()=>load(N+1);
 $("rp-ov").onchange=draw;
-document.addEventListener("keydown",e=>{ if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&e.target.type!=="range") return;
+document.addEventListener("keydown",e=>{ if(!isOn()) return; if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&e.target.type!=="range") return;
   if(e.code==="Space"){ e.preventDefault(); playing?stop():play(); } else if(e.code==="ArrowRight"){ stop(); stepFwd(); } else if(e.code==="ArrowLeft"){ stop(); seek(P-1); } });
-const hm=location.hash.match(/^#l(\d+)(?:s(\d+))?(o)?$/)||[]; if(hm[3]) $("rp-ov").checked=true;
-load(hm[1]?+hm[1]:3).then(()=>{ if(hm[2]) seek(+hm[2]); });
+function start(){ if(started) return; started=true; const hm=location.hash.match(/^#m?l(\d+)(?:s(\d+))?(?:p[\d.]+)?(o)?f?$/)||[]; if(hm[3]) $("rp-ov").checked=true;
+load(hm[1]?+hm[1]:(window.RP_CUR||3)).then(()=>{ if(hm[2]) seek(+hm[2]); }); }
+document.addEventListener("rp-tab",e=>{ if(e.detail!=="a"){ stop(); return; } if(!started) start(); else if(window.RP_CUR && window.RP_CUR!==N) load(window.RP_CUR); else history.replaceState(null,"","#l"+N); });
+if(isOn()) start();
 })();
