@@ -8,7 +8,8 @@ const cv=$("rl-cv"), g=cv.getContext("2d");
 const DW=720, DH=1560, Z=0.6; cv.width=Math.round(DW*Z); cv.height=Math.round(DH*Z);
 // ---- HUD theo LevelScenePrefab (px thiết kế 720×1560; 1 unit = 156 px; RoomHud scale 1,5416) ----
 const U=156, HS=1.5415804;
-const TOPY=780-4.306*U, BY=780-(4.306+0.2-0.7*HS)*U, TY=780-(4.306+0.2-1.309*HS)*U;
+const SHIFT=-92;  // bỏ hàng nút trên (chơi lại / tạm dừng) nên dịch cụm giỏ + khay lên
+const BY=780-(4.306+0.2-0.7*HS)*U+SHIFT, TY=780-(4.306+0.2-1.309*HS)*U+SHIFT;
 const BXS=[-0.8983333,0,0.8983333].map(x=>360+x*HS*U), SXS=[-3,-2,-1,0,1,2,3].map(k=>360+k*0.308*HS*U);
 const BOX=[191*0.62167364*HS,134*0.62167364*HS], LID=[199*0.62167*HS,39*0.62167*HS], LIDY=0.222*HS*U;
 const CNT_Y=0.29*HS*U, CNT=[144/278*0.35192105*HS*U,122/278*0.35192105*HS*U], NAME_Y=0.05*HS*U, NAME_W=0.6136*HS*U, MOUTH_Y=0.02*HS*U;
@@ -16,8 +17,7 @@ const LOCK=[119/278*0.5407356*HS*U,149/278*0.5407356*HS*U], AR=1.0581695*HS, TAG
 const BAR=[2.0343907*0.6181214*HS*U,0.77697843*0.6181214*HS*U], BARB=96/278*0.6181214*HS*U;
 const SLOT=[0.66906476*0.45199*HS*U,0.6644242*0.45199*HS*U], SLB=[92/278*0.45199*HS*U,40/278*0.45199*HS*U];
 const YEL=[137/278*0.28528997*HS*U,271/278*0.28528997*HS*U], ADI=[150/278*0.36455786*HS*U,164/278*0.36455786*HS*U];
-const TAGD=[0.4590194*U,0.4691093*U], TAGB=[56/278*U,49/278*U,56/278*U,59/278*U];
-const HUDN=["Basket","BasketLid","LockIcon","LevelTagGold","AdsIcon","BundleBackgroundLight","FillBarBase","BoosterButtonYellow","GoldIndicator_0","LevelTagDefault","RestartButtonIcon","PauseIcon"];
+const HUDN=["Basket","BasketLid","LockIcon","LevelTagGold","AdsIcon","BundleBackgroundLight","FillBarBase","BoosterButtonYellow","GoldIndicator_0"];
 const HUD={};
 function loadScript(src){ return new Promise((ok,ko)=>{ const s=document.createElement("script"); s.src=src; s.onload=ok; s.onerror=ko; document.head.appendChild(s); }); }
 function loadImg(src){ return new Promise((ok,ko)=>{ const i=new Image(); i.onload=()=>ok(i); i.onerror=ko; i.src=src; }); }
@@ -98,9 +98,6 @@ function draw(){ if(!L) return;
     const c=itemCenter(ring); g.beginPath(); g.arc(c[0],c[1],16+50*(phi/0.18),0,7); g.strokeStyle=`rgba(255,255,255,${1-phi/0.18})`; g.lineWidth=5; g.stroke(); }
   g.restore();
   if(mode()==="full"){ g.fillStyle="rgba(43,43,51,.92)"; g.fillRect(0,0,DW,RY0()-6); }
-  // nút trên
-  for(const [x,ic,w,h,dy] of [[360-1.753*U,"RestartButtonIcon",66/278*0.966*U,79/278*0.9548*U,0.044*U],[360+1.752*U,"PauseIcon",48/278*1.0329*U,46/278*1.0329*U,0.05*U]]){
-    nine("LevelTagDefault",x,TOPY-0.022*U,TAGD[0],TAGD[1],[56,49,56,59],TAGB); spr(ic,x,TOPY-dy,w,h); }
   // giỏ
   for(let b=0;b<3;b++){ const x=BXS[b]; g.save();
     let sc=1; if(b===bounce) sc=1+0.07*Math.sin((phi-0.72)/0.08*Math.PI); if(b===newIn){ sc*=0.6+0.4*newU; g.globalAlpha=newU; }
