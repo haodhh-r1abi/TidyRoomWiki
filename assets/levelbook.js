@@ -71,7 +71,7 @@ function drawCharts(){
 // ---------- detail ----------
 function select(n){ n=Math.max(1,Math.min(200,+n||1)); SEL=n; $("lv-n").value=n; const r=BY[n]; if(!r) return;
   $("lv-img").src=`${root}assets/img/rooms/l${String(n).padStart(3,"0")}${COV?"_c":""}.jpg`;
-  $("lv-full").href=`${root}level_previews/full/level_${String(n).padStart(3,"0")}.jpg`; $("lv-covfull").href=`${root}level_previews/cover/level_${String(n).padStart(3,"0")}.jpg`;
+  $("lv-full").href=`${root}level_previews/full/level_${String(n).padStart(3,"0")}.jpg`; $("lv-covfull").href=`${root}level_previews/cover/level_${String(n).padStart(3,"0")}.jpg`; $("lv-replay").href=`${root}appendix/replay.html#l${n}`;
   $("lv-title").innerHTML=`${esc(r.title)} · <span class="${r.difficulty==="Hard"?"lb-d1":r.difficulty==="Super Hard"?"lb-d2":""}">${r.difficulty}</span>`+(r.milestone?` · <span class="muted">${esc(r.milestone)}</span>`:"");
   $("lv-kpi").innerHTML=[["items","món"],["orders","đơn"],["types","loại đồ"],["time_s","giây"],["free0","lấy được lúc đầu"],["buried_pct","bị phủ ≥ 50%"],["layers","lớp chồng TB"],
     ["ord_short","đơn thiếu món"],["search_free","lấy được : món cần"],["sim_stuck","lượt kẹt"],["sim_tray_max","khay đầy nhất"],["est","ước lượng"]]

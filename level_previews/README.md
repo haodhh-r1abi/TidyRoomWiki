@@ -6,7 +6,7 @@ không có HUD, giỏ, khay, và game có thể lật phòng lúc chạy (`FlipM
 
 | Thư mục | Kích thước | Nội dung |
 |---|---|---|
-| `full/` | 1461 × 1560 (độ phân giải gốc của nền) | Phòng lúc bắt đầu level |
+| `full/` | độ phân giải gốc của nền: 1440 × 1560 (197 level), 1220 hoặc 1461 × 1560 (3 level) | Phòng lúc bắt đầu level |
 | `cover/` | 1000 px | Như trên, phủ màu theo luật «bị che» lúc bắt đầu: **xanh = lấy được ngay**, **đỏ = bị che** |
 | `web/` | 520 px | Bản dùng trên wiki |
 | `thumb/` | 128 px | Thu nhỏ cho bảng / lưới |
