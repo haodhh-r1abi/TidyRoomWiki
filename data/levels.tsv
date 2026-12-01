@@ -1,0 +1,201 @@
+level	title	background	difficulty	time_s	orders	items_ordered	order_min	order_max	items_in_room	item_types	new_item_types	sec_per_item
+1	Study	study	NORMAL	90	5	26	4	6	26	5	5	3.46
+2	Bedroom	bedroom	NORMAL	165	20	80	3	5	80	15	14	2.06
+3	Living room	living_room	NORMAL	360	43	209	3	8	209	23	14	1.72
+4	Classroom	classroom	HARD	360	48	202	3	6	202	16	9	1.78
+5	Kitchen	kitchen	NORMAL	360	48	201	3	6	201	20	10	1.79
+6	Cinema	cinema	NORMAL	330	44	181	3	6	181	18	7	1.82
+7	Indoor playground	indoor_playground	NORMAL	315	43	172	3	6	172	28	17	1.83
+8	Pet shop	pet_shop	NORMAL	345	46	196	3	6	196	23	11	1.76
+9	Party room	party_room	SUPER_HARD	345	50	191	3	5	191	35	18	1.81
+10	Bakery	bakery	NORMAL	345	46	200	3	6	200	20	8	1.73
+11	TV room	tv_room	NORMAL	330	45	183	3	5	183	27	9	1.8
+12	Train station	train_station	NORMAL	345	48	199	3	6	199	20	4	1.73
+13	Front porch	front_porch	NORMAL	345	49	192	3	5	192	37	20	1.8
+14	Art studio	art_studio	HARD	345	47	191	3	6	191	24	7	1.81
+15	Lobby	lobby	NORMAL	345	51	200	3	6	200	26	7	1.73
+16	Spa	spa	NORMAL	360	51	207	3	6	207	24	5	1.74
+17	Plant shop	plant_shop	NORMAL	360	46	201	3	6	201	28	5	1.79
+18	Meeting room	meeting_room	NORMAL	330	47	187	3	6	187	27	2	1.76
+19	Blue dorm room	blue_dorm_room	SUPER_HARD	345	47	195	3	5	195	35	6	1.77
+20	BBQ restaurant	bbq_restaurant	NORMAL	330	44	190	3	6	190	18	6	1.74
+21	Clothing boutique	clothing_boutique	NORMAL	360	50	202	3	6	202	20	2	1.78
+22	Vintage photo studio	vintage_photo_studio	NORMAL	345	52	198	3	6	198	25	1	1.74
+23	Gaming café	gaming_cafe	NORMAL	360	47	203	3	6	203	27	3	1.77
+24	Warehouse	warehouse	HARD	315	46	180	3	6	180	29	9	1.75
+25	Home gym	home_gym	NORMAL	330	47	186	3	6	186	28	2	1.77
+26	Shoe and key repair	shoe_and_key_repair	NORMAL	330	46	187	3	5	187	22	5	1.76
+27	Tea room	tea_room	NORMAL	360	49	206	3	6	206	22	1	1.75
+28	Scooter garage	scooter_garage	NORMAL	360	55	207	3	6	207	23	4	1.74
+29	Candy store	candy_store	SUPER_HARD	285	37	153	3	6	153	24	3	1.86
+30	Mini market	mini_market	NORMAL	315	41	176	3	6	176	17	2	1.79
+31	Aquarium bedroom	aquarium_bedroom	NORMAL	345	47	196	3	6	196	19	2	1.76
+32	Factory	factory	NORMAL	360	53	208	3	6	208	23	0	1.73
+33	Balcony	balcony	NORMAL	330	45	188	3	6	188	21	0	1.76
+34	Attic	attic	HARD	360	55	202	3	5	202	27	0	1.78
+35	Storage room	storage_room	NORMAL	360	50	202	3	6	202	26	0	1.78
+36	Plant studio	plant_studio	NORMAL	285	39	160	3	6	160	23	5	1.78
+37	Ice cream truck	ice_cream_truck	NORMAL	360	50	205	3	5	205	19	0	1.76
+38	Entryway	entryway	NORMAL	330	44	181	3	6	181	25	0	1.82
+39	Modern kitchen	modern_kitchen	SUPER_HARD	360	53	202	3	5	202	25	2	1.78
+40	Bank	bank	NORMAL	345	51	200	3	6	200	18	4	1.73
+41	Claw machines	claw_machines	NORMAL	330	51	185	3	5	185	27	4	1.78
+42	Help desk	help_desk	NORMAL	360	49	201	3	6	201	26	0	1.79
+43	Backyard BBQ	backyard_bbq	NORMAL	330	43	190	3	6	190	21	2	1.74
+44	Walk-in closet	walk_in_closet	HARD	345	49	192	3	5	192	26	2	1.8
+45	Garden wedding	garden_wedding	NORMAL	315	46	179	3	6	179	29	0	1.76
+46	Kitchenware shop	kitchenware_shop	NORMAL	360	46	203	3	6	203	19	1	1.77
+47	Dining room	dining_room_2	NORMAL	345	48	197	3	6	197	26	0	1.75
+48	Dog yard	dog_yard	NORMAL	345	46	197	3	6	197	23	3	1.75
+49	Sunroom	sunroom	SUPER_HARD	345	44	198	3	6	198	28	1	1.74
+50	Showroom	showroom	NORMAL	360	55	204	3	6	204	20	1	1.76
+51	Private office	private_office	NORMAL	360	47	202	3	6	202	28	0	1.78
+52	Craft workshop	craft_workshop	NORMAL	345	52	196	3	6	196	21	0	1.76
+53	Kids' bedroom	kids_bedroom	NORMAL	330	47	188	3	6	188	28	1	1.76
+54	Coffee bar	coffee_bar	HARD	330	45	190	3	6	190	21	0	1.74
+55	Retro arcade	retro_arcade	NORMAL	360	50	202	3	6	202	20	0	1.78
+56	Gift shop	gift_shop	NORMAL	345	45	200	3	6	200	19	2	1.73
+57	Teppanyaki bar	teppanyaki_bar	NORMAL	360	48	208	3	6	208	19	0	1.73
+58	Record store	record_store	NORMAL	345	50	198	3	6	198	21	1	1.74
+59	Makeup room	makeup_room	SUPER_HARD	345	49	193	3	6	193	28	0	1.79
+60	Cafeteria	cafeteria	NORMAL	345	46	193	3	6	193	17	0	1.79
+61	Barbershop	barbershop	NORMAL	345	50	199	3	5	199	36	5	1.73
+62	Billiards bar	billiards_bar	NORMAL	345	46	194	3	6	194	21	0	1.78
+63	Grocery store	grocery_store	NORMAL	345	45	200	3	6	200	18	1	1.73
+64	Variety store	variety_store	HARD	360	48	207	3	6	207	23	7	1.74
+65	Breakfast bar	breakfast_bar	NORMAL	360	47	204	3	6	204	18	0	1.76
+66	Airport check-in	airport_check_in	NORMAL	345	50	197	3	6	197	21	0	1.75
+67	Burger diner	burger_diner	NORMAL	345	50	200	3	6	200	23	1	1.73
+68	Copper hot pot	copper_hot_pot	NORMAL	360	51	208	3	6	208	20	0	1.73
+69	Produce market	produce_market	SUPER_HARD	345	49	198	3	5	198	20	0	1.74
+70	Dining room	dining_room	NORMAL	330	46	182	3	6	182	24	1	1.81
+71	Classic barbershop	classic_barbershop	NORMAL	345	43	199	3	6	199	21	0	1.73
+72	Fireplace living room	fireplace_living_room	NORMAL	360	45	202	3	6	202	26	0	1.78
+73	Basement	basement	NORMAL	345	49	194	3	5	194	34	0	1.78
+74	Hot pot restaurant	hot_pot_restaurant	HARD	375	56	217	3	6	217	24	0	1.73
+75	Nail salon	nail_salon	NORMAL	345	47	194	3	6	194	35	4	1.78
+76	Photo studio	photo_studio	NORMAL	360	50	204	3	6	204	22	0	1.76
+77	Office	office	NORMAL	345	41	196	3	6	196	16	0	1.76
+78	Log cabin	log_cabin	NORMAL	360	52	207	3	6	207	25	1	1.74
+79	Executive office	executive_office	SUPER_HARD	330	46	183	3	5	183	30	1	1.8
+80	Pastel shop	pastel_shop	NORMAL	330	40	185	3	6	185	18	0	1.78
+81	Music studio	music_studio	NORMAL	330	46	190	3	6	190	19	1	1.74
+82	Fireworks shop	fireworks_shop	NORMAL	345	47	195	3	6	195	20	2	1.77
+83	Dance arcade	dance_arcade	NORMAL	345	50	199	3	5	199	22	0	1.73
+84	Pool deck	pool_deck	HARD	345	48	196	3	6	196	25	6	1.76
+85	Pink dorm room	pink_dorm_room	NORMAL	345	50	200	3	6	200	28	0	1.73
+86	Character shop	character_shop	NORMAL	315	45	180	3	6	180	17	0	1.75
+87	Laundromat	laundromat	NORMAL	360	56	209	3	5	209	29	3	1.72
+88	Clinic	clinic	NORMAL	330	43	186	3	6	186	21	3	1.77
+89	Game room	game_room	SUPER_HARD	300	44	168	3	6	168	23	0	1.79
+90	Vlog room	vlog_room	NORMAL	315	48	180	3	5	180	35	0	1.75
+91	Cinema lobby	cinema_lobby	NORMAL	345	50	198	3	6	198	19	0	1.74
+92	Kids' activity room	kids_activity_room	NORMAL	345	46	200	3	6	200	20	1	1.73
+93	Stationery store	stationery_store	NORMAL	345	48	195	3	6	195	26	2	1.77
+94	Patio	patio	HARD	345	49	191	3	5	191	25	0	1.81
+95	Bus stop	bus_stop	NORMAL	360	57	206	3	6	206	19	0	1.75
+96	Antique shop	antique_shop	NORMAL	360	48	201	3	6	201	22	1	1.79
+97	Sewing room	sewing_room	NORMAL	345	54	200	3	6	200	24	0	1.73
+98	Auto repair garage	auto_repair_garage	NORMAL	360	52	207	3	6	207	25	4	1.74
+99	Campsite	campsite	SUPER_HARD	345	49	200	3	6	200	23	0	1.73
+100	Office kitchenette	office_kitchenette	NORMAL	360	46	205	3	6	205	19	0	1.76
+101	Bowling	bowling	NORMAL	345	49	200	3	6	200	23	23	1.73
+102	Bike Shop	bike_shop	NORMAL	345	56	200	3	6	200	23	16	1.73
+103	Picnic	picnic	NORMAL	345	48	200	3	6	200	23	21	1.73
+104	Art	art	HARD	345	57	200	3	5	200	23	22	1.73
+105	Cosmetics	cosmetics	NORMAL	345	46	200	3	6	200	23	21	1.73
+106	Barbecue	barbecue	NORMAL	345	46	200	3	6	200	23	15	1.73
+107	Stationery	stationery	NORMAL	345	47	200	3	6	200	23	9	1.73
+108	Ice Cream	ice_cream	NORMAL	345	49	200	3	6	200	23	12	1.73
+109	Books and Games	books_games	SUPER_HARD	345	51	200	3	5	200	23	18	1.73
+110	Bathroom	bathroom_2	NORMAL	345	46	200	3	5	200	23	10	1.73
+111	Barber Shop	barber_shop	NORMAL	345	48	200	3	6	200	23	3	1.73
+112	Science	science	NORMAL	345	47	200	3	6	200	23	12	1.73
+113	Writer Room	writer_room	NORMAL	345	47	200	3	6	200	23	6	1.73
+114	Cinema	cinema_2	HARD	345	51	200	3	6	200	23	8	1.73
+115	Dentist	dentist	NORMAL	345	46	200	4	5	200	23	13	1.73
+116	Bakery	bakery_2	NORMAL	345	47	200	3	6	200	23	6	1.73
+117	Tools	tools	NORMAL	345	48	200	3	6	200	23	14	1.73
+118	Electronics	electronics	NORMAL	345	46	200	3	6	200	23	8	1.73
+119	Magic Show	magic_show	SUPER_HARD	345	49	200	3	6	200	23	10	1.73
+120	Shoes	shoes	NORMAL	345	50	200	3	6	200	23	10	1.73
+121	Party	party	NORMAL	345	48	200	3	6	200	23	8	1.73
+122	Health	health	NORMAL	345	47	200	3	5	200	23	3	1.73
+123	Theater	theater	NORMAL	345	49	200	3	6	200	23	1	1.73
+124	Detective	detective	HARD	345	48	200	3	5	200	23	5	1.73
+125	Baby	baby	NORMAL	345	49	200	3	6	200	23	14	1.73
+126	Woodshop	woodshop	NORMAL	345	48	200	3	6	200	23	1	1.73
+127	Bazaar	bazaar	NORMAL	345	49	200	3	6	200	23	10	1.73
+128	Sewing	sewing	NORMAL	345	48	200	3	6	200	23	11	1.73
+129	Dino Museum	dino_museum	SUPER_HARD	345	49	200	3	6	200	23	5	1.73
+130	Sports	sports	NORMAL	345	49	200	3	6	200	23	3	1.73
+131	Geology	geology	NORMAL	345	52	200	3	6	200	22	2	1.73
+132	Train Station	train_station_2	NORMAL	345	48	200	3	6	200	23	3	1.73
+133	Groceries	groceries	NORMAL	345	48	200	3	5	200	23	6	1.73
+134	Pantry	pantry	HARD	345	46	200	3	6	200	23	3	1.73
+135	Fast Food	fast_food	NORMAL	345	49	200	3	6	200	23	2	1.73
+136	Fruit and Vegetables	fruit_veg	NORMAL	345	49	200	3	5	200	23	3	1.73
+137	Wild West	wild_west	NORMAL	345	57	200	3	5	200	23	5	1.73
+138	Spa	spa_2	NORMAL	345	52	200	3	5	200	23	0	1.73
+139	Accessories	accessories	SUPER_HARD	345	49	200	3	6	200	23	0	1.73
+140	Music	music	NORMAL	345	50	200	3	6	200	23	12	1.73
+141	Repair Shop	repair_shop	NORMAL	345	48	200	3	6	200	23	1	1.73
+142	Bags	bags	NORMAL	345	48	200	3	5	200	23	1	1.73
+143	Yoga	yoga	NORMAL	345	52	200	3	5	200	23	0	1.73
+144	Construction	construction	HARD	345	50	200	3	5	200	23	6	1.73
+145	Cleaning	cleaning	NORMAL	345	48	200	3	6	200	23	9	1.73
+146	Office	office_2	NORMAL	345	56	200	3	6	200	23	1	1.73
+147	Airport	airport	NORMAL	345	52	200	3	5	200	23	0	1.73
+148	Toys	toys	NORMAL	345	52	200	3	5	200	23	2	1.73
+149	Candy Shop	candy_shop	SUPER_HARD	345	47	200	3	6	200	23	1	1.73
+150	Tableware	tableware	NORMAL	345	47	200	3	6	200	23	2	1.73
+151	Tea Garden	tea_garden	NORMAL	345	55	200	3	6	200	23	0	1.73
+152	Cafe	cafe	NORMAL	345	48	200	3	6	200	23	0	1.73
+153	Castle	castle	NORMAL	345	47	200	3	6	200	16	9	1.73
+154	Teen Room	teen_room	HARD	345	52	200	3	6	200	23	3	1.73
+155	Beach	beach	NORMAL	345	53	200	3	6	200	23	9	1.73
+156	Robotics	robotics	NORMAL	345	51	200	3	6	200	23	0	1.73
+157	Climbing	climbing	NORMAL	345	55	200	3	6	200	23	3	1.73
+158	Submarine	submarine	NORMAL	345	52	200	3	5	200	23	1	1.73
+159	Bee Farm	bee_farm	SUPER_HARD	345	51	200	3	5	200	23	6	1.73
+160	Game Hall	game_hall	NORMAL	345	48	200	3	6	200	23	1	1.73
+161	Wedding	wedding	NORMAL	345	50	200	3	5	200	23	0	1.73
+162	Farm	farm	NORMAL	345	52	200	3	5	200	23	3	1.73
+163	Easter	easter	NORMAL	345	51	200	3	5	200	23	3	1.73
+164	Mine	mine	HARD	345	50	200	3	6	200	23	1	1.73
+165	Police Station	police_station	NORMAL	345	52	200	3	6	200	23	3	1.73
+166	Camping	camping	NORMAL	345	52	200	3	6	200	23	3	1.73
+167	Bank	bank_2	NORMAL	345	50	200	3	6	200	23	3	1.73
+168	Kitchen	kitchen_3	NORMAL	345	52	200	3	6	200	23	11	1.73
+169	Attic	attic_2	SUPER_HARD	345	54	200	3	5	200	23	3	1.73
+170	Dollhouse	dollhouse	NORMAL	345	50	200	3	6	200	23	0	1.73
+171	Pets	pets	NORMAL	345	54	200	3	6	200	23	11	1.73
+172	Archaeology	archaeology	NORMAL	345	55	200	3	5	200	23	6	1.73
+173	Halloween	halloween	NORMAL	345	53	200	3	5	200	23	3	1.73
+174	Circus	circus	HARD	345	50	200	3	5	200	23	1	1.73
+175	Laundry	laundry	NORMAL	345	49	200	3	6	200	23	7	1.73
+176	Winter Lodge	winter_lodge	NORMAL	345	51	200	3	6	200	23	2	1.73
+177	Collector	collector	NORMAL	345	57	200	3	5	200	23	0	1.73
+178	Lighthouse	lighthouse	NORMAL	345	54	200	3	5	200	23	1	1.73
+179	Photo Studio	photo_studio_2	SUPER_HARD	345	53	200	3	5	200	23	1	1.73
+180	Classroom	classroom_2	NORMAL	345	46	200	3	6	200	23	0	1.73
+181	Florist	florist	NORMAL	345	54	200	3	6	200	23	0	1.73
+182	Entryway	entryway_2	NORMAL	345	56	200	3	6	200	23	1	1.73
+183	Hotel	hotel	NORMAL	345	56	200	3	5	200	23	2	1.73
+184	Christmas	christmas	HARD	345	50	200	3	6	200	23	3	1.73
+185	Bedroom	bedroom_2	NORMAL	345	54	200	3	6	200	23	0	1.73
+186	Sushi Bar	sushi_bar_2	NORMAL	345	55	200	3	5	200	23	0	1.73
+187	Fire Station	fire_station	NORMAL	345	54	200	3	5	200	23	0	1.73
+188	Living Room	living_room_2	NORMAL	345	55	200	3	6	200	23	0	1.73
+189	Golf Club	golf_club	SUPER_HARD	345	53	200	3	5	200	23	0	1.73
+190	Post Office	post_office	NORMAL	345	54	200	3	6	200	23	0	1.73
+191	Garden	garden	NORMAL	345	57	200	3	6	200	23	1	1.73
+192	Clothes	clothes	NORMAL	345	47	200	3	6	200	23	1	1.73
+193	Garage	garage	NORMAL	345	52	200	3	5	200	23	1	1.73
+194	Carnival	carnival	HARD	345	50	200	3	6	200	23	0	1.73
+195	Arcade	arcade	NORMAL	345	49	200	3	6	200	23	0	1.73
+196	Balcony	balcony_2	NORMAL	345	52	200	3	6	200	23	0	1.73
+197	Basement	basement_2	NORMAL	345	55	200	3	5	200	23	0	1.73
+198	Bowling	bowling	NORMAL	345	49	200	3	6	200	23	0	1.73
+199	Fishing	fishing	SUPER_HARD	345	58	200	3	5	200	23	0	1.73
+200	Bike Shop	bike_shop	NORMAL	345	56	200	3	6	200	23	0	1.73

@@ -1,0 +1,772 @@
+type	name_en	name_vi	levels_used	first_level
+1	Trousers	Quần dài	13	3
+2	Toy vehicle	Xe đồ chơi	11	2
+3	Plush doll	Búp bê bông	23	2
+4	Snack bag	Gói bim bim	41	3
+5	Soda can	Lon nước ngọt	37	3
+6	Scrap paper	Giấy vụn	75	3
+7	Fruit peel	Vỏ trái cây	33	3
+8	Empty bottle	Chai rỗng	32	3
+9	Sports gear	Đồ thể thao	12	3
+11	Hat	Mũ	29	2
+12	Towel	Khăn	34	2
+13	Pen	Bút	3	58
+14	Socks	Tất	4	2
+15	Computer part	Linh kiện máy tính	24	3
+16	Shoes	Giày	17	3
+17	Book	Sách	29	3
+18	Phone	Điện thoại	50	2
+19	Tableware	Bát đĩa	18	5
+20	Instrument	Nhạc cụ	17	3
+21	Keys	Chìa khóa	32	2
+22	Photo frame	Khung ảnh	17	9
+23	Skirt	Váy	7	3
+24	Top	Áo	25	2
+25	Makeup	Đồ trang điểm	7	16
+26	Glasses	Kính	37	2
+27	Cup	Cốc	47	4
+28	Handbag	Túi xách	22	2
+29	Comb	Lược	8	19
+30	Hanger	Móc áo	12	2
+31	Shorts	Quần đùi	3	21
+32	Building blocks	Khối xếp hình	3	7
+33	Tissue	Khăn giấy	67	4
+34	Toy gun	Súng đồ chơi	5	7
+35	Cleaning supplies	Đồ vệ sinh	1	31
+36	Washbasin	Bồn rửa	26	5
+37	Frying pan	Chảo	6	5
+38	Rice cooker	Nồi cơm điện	4	5
+39	Thermos	Bình giữ nhiệt	27	3
+40	Seasoning	Gia vị	10	5
+41	Soup pot	Nồi canh	3	5
+42	Apron	Tạp dề	21	5
+43	Gloves	Găng tay	48	3
+44	Knife	Dao	12	5
+45	Vegetable	Rau củ	10	5
+46	Fruit	Trái cây	18	5
+47	Cardboard box	Thùng giấy	62	4
+48	Repair tool	Đồ sửa chữa	12	15
+49	Flower pot	Chậu hoa	6	4
+50	Schoolbag	Cặp sách	39	4
+51	Broom	Chổi	42	4
+52	Textbook	Sách giáo khoa	5	4
+53	Notebook	Sổ tay	20	4
+54	Stationery	Văn phòng phẩm	18	4
+55	Folder	Bìa hồ sơ	19	12
+56	Calculator	Máy tính bỏ túi	12	15
+57	Telephone	Điện thoại bàn	8	15
+58	Hair clip	Kẹp tóc	2	31
+59	Paper cup	Cốc giấy	27	6
+60	Stapler	Dập ghim	7	15
+61	Printer	Máy in	6	15
+62	Tote bag	Túi vải	51	7
+63	Hair dye	Thuốc nhuộm	4	8
+64	Shampoo	Dầu gội	5	16
+65	Wig	Tóc giả	4	61
+66	Clippers	Tông đơ	3	8
+67	Hair scissors	Kéo cắt tóc	3	61
+68	Hair dryer	Máy sấy tóc	5	8
+69	Brush	Bàn chải	13	8
+70	Squeegee	Cây gạt nước	6	25
+71	Mop	Cây lau nhà	19	14
+72	Game console	Máy chơi game	9	9
+73	Dustpan	Hốt rác	5	36
+74	Bath towel	Khăn tắm	3	24
+75	Bottled water	Nước đóng chai	44	7
+76	Soda	Nước ngọt	12	7
+77	Radio	Radio	21	7
+78	Napkin	Khăn ăn	6	39
+79	Tray	Khay	6	20
+80	Clip	Kẹp giấy	5	10
+81	Coffee beans	Hạt cà phê	4	24
+82	Milk	Sữa	9	10
+83	Coffee cup	Tách cà phê	4	30
+84	Dishcloth	Khăn lau bát	23	8
+85	Paper bag	Túi giấy	35	10
+86	Pour-over kettle	Ấm cổ ngỗng	2	26
+87	Milk tea cup	Cốc trà sữa	16	10
+88	Bell	Chuông	1	9
+89	Baby formula	Sữa bột	3	24
+90	Diaper	Tã	1	24
+92	Baby bottle	Bình sữa	4	9
+93	Donut	Bánh donut	3	10
+94	Cake box	Hộp bánh	3	9
+95	Wrapper	Giấy gói	3	10
+96	Sandwich	Bánh mì kẹp	5	10
+97	Bread	Bánh mì	5	10
+100	Snack	Đồ ăn vặt	1	1
+101	Books	Chồng sách	2	1
+102	Electronics	Đồ điện tử	1	1
+103	Clothes	Quần áo	1	1
+104	Stationery set	Bộ văn phòng phẩm	1	1
+105	Short skirt	Váy ngắn	1	2
+106	Shorts	Quần đùi	2	2
+107	Long pants	Quần dài	1	2
+111	Socks	Tất	10	19
+200	Cushion	Gối tựa	29	7
+201	Hairpin	Ghim tóc	7	19
+202	Umbrella	Ô	19	6
+203	Desk lamp	Đèn bàn	19	11
+204	Socket	Ổ cắm	23	11
+205	Popcorn	Bỏng ngô	13	6
+207	Chips	Khoai chiên	19	6
+208	Poster	Áp phích	11	6
+209	Ashtray	Gạt tàn	16	11
+210	Mahjong	Mạt chược	1	70
+211	Playing cards	Bài tây	4	30
+215	Wine glass	Ly rượu vang	8	11
+216	Red wine	Rượu vang đỏ	9	11
+217	Microphone	Micro	4	9
+218	Remote	Điều khiển	11	11
+219	Disc	Đĩa CD	4	11
+220	Jump rope	Dây nhảy	3	7
+221	Grip trainer	Kìm bóp tay	1	25
+222	Medicine bottle	Lọ thuốc	10	18
+223	Canned food	Đồ hộp	2	8
+224	Cat litter	Cát mèo	1	8
+225	Pet cage	Lồng thú cưng	2	8
+226	Cat teaser	Cần câu mèo	2	8
+227	Cat food	Thức ăn mèo	1	8
+229	Belt	Thắt lưng	2	26
+230	Mirror	Gương	5	44
+231	Necklace	Vòng cổ	3	44
+232	Bracelet	Vòng tay	3	9
+233	Battery	Pin	4	9
+234	Suitcase	Vali	7	12
+235	Toy rifle	Súng trường đồ chơi	7	7
+236	Colored ball	Bóng màu	11	7
+237	Movie ticket	Vé xem phim	2	6
+238	Red ball	Bóng đỏ	3	7
+239	Gold ball	Bóng vàng	2	7
+240	Blue ball	Bóng xanh dương	1	84
+241	Green ball	Bóng xanh lá	2	7
+242	Pink ball	Bóng hồng	2	7
+243	Purple ball	Bóng tím	3	7
+244	Orange ball	Bóng cam	2	53
+246	White ball	Bóng trắng	1	84
+247	Swim cap	Mũ bơi	1	84
+248	Swim trunks	Quần bơi	1	84
+249	Swim skirt	Váy bơi	1	84
+250	Goggles	Kính bơi	1	84
+251	Swim ring	Phao bơi	2	7
+252	Safety gear	Đồ bảo hộ	1	79
+253	Dinner set	Bộ bát đĩa	1	19
+254	Laundry supplies	Đồ giặt giũ	3	24
+255	Bath kit	Bộ đồ tắm	1	8
+256	Laptop	Laptop	7	18
+271	Disinfectant	Nước sát khuẩn	4	24
+272	Noodles and sausage	Mì và xúc xích	7	24
+273	Water jug	Bình nước	3	61
+274	Tea set	Bộ ấm trà	4	27
+275	Candy jar	Hũ kẹo	9	9
+276	Lollipop	Kẹo mút	6	24
+277	Plastic bag	Túi ni lông	11	12
+278	Chocolate	Sô-cô-la	7	9
+279	Spicy snack	Snack cay	5	23
+300	Flashlight	Đèn pin	10	11
+301	Parcel	Bưu kiện	3	15
+302	Car key	Chìa khóa xe	10	11
+303	Face mask	Khẩu trang	16	6
+305	Porcelain	Đồ sứ	10	15
+306	Christmas tree	Cây thông Noel	10	7
+307	Necktie	Cà vạt	1	87
+309	Watch	Đồng hồ	1	20
+312	Sunglasses	Kính râm	1	81
+313	Gift box	Hộp quà	11	17
+316	Medicine	Thuốc	1	88
+317	Stethoscope	Ống nghe	1	88
+318	Syringe	Ống tiêm	1	88
+319	Cotton swab	Tăm bông	2	16
+321	Hot pot ladle	Muôi lẩu	3	46
+322	Meat dish	Món thịt	4	20
+323	Staple food	Lương thực	3	63
+324	Price tag	Thẻ giá	3	56
+325	Egg	Trứng	3	39
+326	Envelope	Phong bì	1	96
+330	Newspaper	Báo	16	12
+331	Postcard	Bưu thiếp	4	17
+332	Craft knife	Dao rọc giấy	2	56
+333	Safety pin	Kim băng	3	40
+334	Commemorative coin	Đồng xu kỷ niệm	1	40
+335	Banknote	Tiền giấy	3	13
+336	Bank card	Thẻ ngân hàng	1	40
+337	Wallet	Ví	10	26
+338	Card reader	Máy quẹt thẻ	4	29
+339	Money counter	Máy đếm tiền	1	40
+340	Salon cape	Áo choàng salon	1	61
+342	Curling iron	Máy uốn tóc	1	61
+343	Spray bottle	Bình xịt	5	17
+344	Iron	Bàn là	1	87
+345	Dust bag	Túi chống bụi	1	87
+346	Storage basket	Giỏ đựng đồ	8	21
+347	Scarf	Khăn quàng	8	20
+351	Walkie-talkie	Bộ đàm	2	13
+357	Wheel hub	Mâm xe	3	28
+358	Engine	Động cơ	1	98
+359	Car hood	Nắp capo	1	98
+360	Tire	Lốp xe	5	28
+361	Shock absorber	Giảm xóc	2	28
+362	Wiper	Gạt nước	1	98
+363	Safety goggles	Kính bảo hộ	3	28
+364	Car window	Kính xe	1	98
+366	Bucket	Xô	3	49
+369	Hose	Ống nước	3	36
+370	Flower basket	Giỏ hoa	3	17
+371	Single flower	Bông hoa	2	17
+372	Bouquet	Bó hoa	4	9
+373	Handmade ceramic	Gốm thủ công	2	36
+374	Record	Đĩa than	3	9
+375	Cassette	Băng cát-xét	2	50
+377	Holiday candle	Nến lễ hội	1	9
+378	Incense	Nhang	1	82
+379	Firecracker	Pháo	1	82
+380	Firework	Pháo hoa	2	13
+387	Twisted pastry	Bánh xoắn	1	29
+388	Animal doll	Búp bê thú	4	9
+389	Figure doll	Mô hình nhân vật	3	13
+390	Gum	Kẹo cao su	2	13
+391	Robot	Robot	4	9
+392	Potted plant	Cây cảnh	3	36
+393	Blind box	Hộp mù	2	41
+394	Dog leash	Dây dắt chó	1	48
+395	Chew toy	Đồ chơi gặm	1	48
+396	Pet food	Thức ăn thú cưng	1	48
+401	Balloon	Bóng bay	1	36
+413	Party popper	Pháo giấy	1	9
+500	Jigsaw	Tranh ghép	1	92
+501	Rubik's cube	Rubik	3	41
+502	Fashion doll	Búp bê thời trang	3	9
+503	Animal model	Mô hình động vật	4	41
+506	Cooking oil	Dầu ăn	3	43
+507	Food gloves	Găng tay nilon	5	20
+508	Order ticket	Phiếu gọi món	5	26
+509	Side snack	Món ăn kèm	1	67
+510	Burger	Bánh burger	2	23
+511	Pencil sharpener	Gọt bút chì	2	93
+513	Correction tape	Bút xóa kéo	1	93
+514	Paper tape	Băng dính giấy	4	29
+516	Doctor's coat	Áo bác sĩ	2	19
+517	Nurse cap	Mũ y tá	1	19
+600	Nail polish	Sơn móng tay	1	75
+601	Nail file	Dũa móng	1	75
+602	Clippers	Bấm móng tay	2	16
+603	Tape measure	Thước dây	3	26
+604	Nail tip	Móng giả	1	75
+605	Nail drill	Máy mài móng	1	75
+606	Plaster model	Tượng thạch cao	1	14
+607	Paint	Màu vẽ	3	14
+608	Paint bucket	Thùng sơn	2	14
+609	Palette	Bảng pha màu	3	14
+610	Paintbrush	Cọ vẽ	2	14
+611	Canvas cloth	Vải canvas	3	14
+612	Fried skewer	Xiên chiên	3	23
+616	Game board	Bàn cờ	1	13
+617	Game box	Hộp trò chơi	2	43
+619	Timer	Đồng hồ hẹn giờ	2	41
+629	Dessert	Tráng miệng	4	20
+635	Fishing rod	Cần câu	1	78
+641	Face mask sheet	Mặt nạ giấy	1	16
+644	Candle	Nến	1	13
+645	Candy	Kẹo	1	13
+647	Scroll	Cuộn giấy cổ	1	13
+648	Crystal ball	Quả cầu pha lê	2	13
+649	Mask	Mặt nạ	1	13
+650	Candy basket	Giỏ kẹo	1	13
+651	Broomstick	Chổi bay	1	13
+652	Potion	Thuốc phép	1	13
+653	Spell book	Sách phép thuật	1	13
+654	Cloak	Áo choàng	1	13
+656	Magic cushion	Đệm phép thuật	1	13
+658	Jack-o'-lantern	Đèn bí ngô	1	13
+659	Haystack	Đống rơm	1	13
+700	Drone	Flycam	2	13
+701	Wireless earbuds	Tai nghe không dây	7	9
+704	Camera	Máy ảnh	5	22
+706	Digital watch	Đồng hồ điện tử	2	24
+707	Thermometer	Nhiệt kế	2	64
+708	Medicine bag	Túi thuốc	1	64
+709	Pill box	Hộp thuốc	1	64
+710	Prescription	Đơn thuốc	1	64
+711	Rubbing alcohol	Cồn sát trùng	3	64
+712	Prescription slip	Phiếu đơn thuốc	2	64
+713	Blood pressure monitor	Máy đo huyết áp	2	64
+1001	Hat	Mũ	10	106
+1002	Cap	Mũ lưỡi trai	13	111
+1003	Scarf	Khăn quàng	10	105
+1004	Glove	Găng tay	7	105
+1005	Belt	Thắt lưng	6	120
+1006	Tie	Cà vạt	9	119
+1007	Glasses	Kính	8	111
+1008	Watch	Đồng hồ	10	119
+1009	Umbrella	Ô	16	109
+1010	Jewelry	Trang sức	6	120
+1011	Clay Vase	Bình gốm	3	169
+1012	Fossil	Hóa thạch	6	113
+1013	Bone	Khúc xương	4	129
+1014	Dig Tool	Dụng cụ đào	2	129
+1015	Stone Tablet	Bia đá	3	129
+1017	Ancient Helmet	Mũ giáp cổ	3	172
+1018	Treasure	Kho báu	1	172
+1019	Tomb	Quan tài đá	1	172
+1020	Oil Lamp	Đèn dầu	1	172
+1021	Paint Tube	Tuýp màu	3	104
+1022	Paintbrush	Cọ vẽ	3	104
+1023	Palette	Bảng pha màu	1	104
+1024	Crayon	Bút sáp	6	104
+1025	Color Pencil	Bút chì màu	5	104
+1026	Sketchbook	Sổ phác thảo	3	104
+1027	Table Easel	Giá vẽ để bàn	2	104
+1029	Stamp	Tem	3	104
+1030	Paint Jar	Hũ màu	4	104
+1031	Baby Bottle	Bình sữa	1	125
+1032	Pacifier	Núm vú giả	2	125
+1033	Rattle	Lục lạc	1	125
+1034	Bib	Yếm ăn	1	125
+1035	Diaper	Tã	1	125
+1037	Teether	Đồ gặm nướu	1	125
+1038	Sippy Cup	Cốc tập uống	4	109
+1039	Potty	Bô em bé	1	125
+1040	Onesie	Áo liền quần	1	125
+1041	Backpack	Ba lô	11	108
+1042	Handbag	Túi xách	3	132
+1043	Tote Bag	Túi vải	15	101
+1044	Wallet	Ví	23	101
+1045	Suitcase	Vali	6	120
+1046	Belt Bag	Túi đeo hông	3	132
+1047	Shopping Bag	Túi mua sắm	14	118
+1050	Duffle Bag	Túi thể thao	8	102
+1051	Bread	Bánh mì	9	116
+1052	Croissant	Bánh sừng bò	5	103
+1053	Donut	Bánh donut	3	116
+1054	Cupcake	Bánh cupcake	4	116
+1055	Cake Slice	Miếng bánh kem	4	116
+1056	Cookie	Bánh quy	5	103
+1057	Pie	Bánh nướng	2	108
+1058	Pretzel	Bánh quy xoắn	5	108
+1059	Macaron	Bánh macaron	5	103
+1060	Muffin	Bánh muffin	4	108
+1061	Toothbrush	Bàn chải đánh răng	7	105
+1062	Toothpaste	Kem đánh răng	5	105
+1063	Soap	Xà phòng	6	105
+1064	Shampoo	Dầu gội	4	110
+1065	Bath Sponge	Bọt biển tắm	6	110
+1067	Bath Toy	Đồ chơi nhà tắm	7	110
+1068	Toilet Paper	Giấy vệ sinh	3	110
+1069	Bath Cup	Cốc súc miệng	6	105
+1070	Bath Scale	Cân sức khỏe	3	110
+1071	Sand Bucket	Xô cát	1	155
+1073	Swim Ring	Phao bơi	1	155
+1074	Flip-Flop	Dép xỏ ngón	1	155
+1075	Sunscreen	Kem chống nắng	7	103
+1076	Beach Ball	Bóng bãi biển	4	103
+1078	Fins	Chân vịt	2	155
+1079	Seashell	Vỏ sò	4	153
+1080	Kick Board	Phao bơi tay	2	155
+1081	Pillow	Gối	4	125
+1082	Blanket	Chăn	10	125
+1083	Alarm Clock	Đồng hồ báo thức	2	183
+1084	Bedside Lamp	Đèn ngủ	3	125
+1085	Cushion	Gối tựa	9	125
+1086	Photo Frame	Khung ảnh	20	101
+1087	Candle	Nến	17	105
+1088	Hot Water Bottle	Túi chườm nóng	2	183
+1089	Sleep Mask	Bịt mắt ngủ	3	154
+1090	Tissue Box	Hộp khăn giấy	5	105
+1091	Book	Sách	12	109
+1093	Board Game	Trò chơi cờ bàn	5	107
+1094	Card Deck	Bộ bài	7	109
+1095	Chess Piece	Quân cờ vua	8	107
+1097	Globe	Quả địa cầu	6	109
+1098	Puzzle Cube	Khối rubik	6	109
+1099	Die	Xúc xắc	6	109
+1101	Sleeping Bag	Túi ngủ	2	166
+1102	Lantern	Đèn lồng	4	157
+1103	Camp Stove	Bếp dã ngoại	2	166
+1104	Thermos	Bình giữ nhiệt	12	106
+1105	Compass	La bàn	6	106
+1106	Binoculars	Ống nhòm	8	106
+1109	Folding Stool	Ghế xếp	5	106
+1110	Cooler	Thùng giữ lạnh	11	103
+1111	Broom	Chổi	6	117
+1112	Mop	Cây lau nhà	1	145
+1113	Bucket	Xô	4	117
+1114	Spray Bottle	Bình xịt	1	145
+1116	Dustpan	Hốt rác	2	145
+1117	Hand Vacuum	Máy hút bụi cầm tay	3	117
+1118	Rubber Glove	Găng tay cao su	1	145
+1119	Cloth	Khăn lau	2	145
+1120	Trash Bin	Thùng rác	4	145
+1121	T-Shirt	Áo phông	3	154
+1122	Knitwear	Áo len	2	154
+1123	Shirt	Áo sơ mi	5	123
+1124	Trousers	Quần dài	1	175
+1125	Skirt	Váy	4	120
+1126	Dress	Váy liền	2	179
+1127	Jacket	Áo khoác	5	120
+1129	Socks	Tất	5	128
+1130	Shorts	Quần đùi	1	192
+1131	Lipstick	Son môi	4	105
+1132	Perfume	Nước hoa	4	105
+1133	Nail Polish	Sơn móng tay	5	105
+1134	Makeup Brush	Cọ trang điểm	5	105
+1135	Hair Brush	Lược chải tóc	5	105
+1137	Mirror	Gương	2	105
+1140	Hair Clip	Kẹp tóc	8	105
+1141	Phone	Điện thoại	7	118
+1142	Laptop	Laptop	4	114
+1143	Tablet	Máy tính bảng	3	118
+1144	Headphones	Tai nghe chụp	7	118
+1145	Camera	Máy ảnh	13	114
+1147	Speaker	Loa	6	114
+1148	Charger	Bộ sạc	7	114
+1149	Keyboard	Bàn phím	7	107
+1150	Mouse	Chuột máy tính	9	107
+1161	Watering Can	Bình tưới	5	136
+1162	Flower Pot	Chậu hoa	8	136
+1166	Garden Glove	Găng tay làm vườn	5	159
+1168	Bird House	Nhà chim	3	159
+1169	Sprayer	Bình phun	2	191
+1171	Cereal	Ngũ cốc	2	133
+1172	Milk	Sữa	6	127
+1174	Pasta	Mì Ý	4	127
+1176	Snack Bag	Gói bim bim	11	106
+1177	Eggs	Trứng	5	127
+1178	Flour	Bột mì	3	133
+1181	Thermometer	Nhiệt kế	2	115
+1182	Bandage	Băng gạc	1	122
+1183	Plaster	Băng cá nhân	2	115
+1187	First Aid Kit	Hộp sơ cứu	1	122
+1188	Ice Pack	Túi chườm lạnh	2	115
+1189	Face Mask	Khẩu trang	2	115
+1192	Rolling Pin	Cây cán bột	1	134
+1193	Whisk	Phới đánh trứng	1	168
+1194	Spatula	Xẻng lật	1	168
+1198	Colander	Rổ lọc	1	168
+1199	Mixing Bowl	Bát trộn	1	134
+1201	Baking Tin	Khuôn nướng	1	168
+1202	Cookie Cutter	Khuôn cắt bánh	3	116
+1205	Baking Dish	Khay nướng	1	168
+1206	Jar	Hũ thủy tinh	3	133
+1208	Bread Box	Hộp đựng bánh mì	1	168
+1211	Grinder	Cối xay tiêu	1	168
+1213	Coffee Maker	Máy pha cà phê	4	150
+1214	Toaster	Máy nướng bánh mì	1	168
+1218	Kitchen Scale	Cân nhà bếp	1	168
+1221	Iron	Bàn là	1	175
+1222	Detergent	Bột giặt	1	175
+1223	Laundry Basket	Giỏ đựng đồ giặt	1	175
+1224	Clothespin	Kẹp phơi đồ	1	175
+1225	Hanger	Móc áo	5	120
+1226	Towel	Khăn	9	102
+1227	Lint Brush	Bàn chải lông vải	1	175
+1228	Spray Bottle	Bình xịt	1	175
+1229	Drying Rack	Giá phơi đồ	2	145
+1231	Vase	Bình hoa	13	101
+1232	Potted Plant	Cây cảnh	18	110
+1233	Table Clock	Đồng hồ để bàn	6	169
+1234	Remote	Điều khiển	5	134
+1235	Magazine	Tạp chí	6	109
+1236	Figurine	Tượng nhỏ	18	101
+1237	Basket	Giỏ	12	109
+1240	Tray	Khay	7	106
+1243	Drum	Trống	1	140
+1244	Tambourine	Trống lắc	1	140
+1245	Maraca	Lắc maraca	1	140
+1247	Harmonica	Kèn harmonica	2	118
+1248	Trumpet	Kèn trumpet	1	140
+1249	Xylophone	Đàn mộc cầm	1	140
+1250	Microphone	Micro	1	140
+1251	Calculator	Máy tính bỏ túi	16	113
+1252	Folder	Bìa hồ sơ	3	122
+1254	Paper Tray	Khay giấy	2	112
+1255	Desk Organizer	Hộp cắm bút	10	107
+1256	Hole Punch	Máy bấm lỗ	8	113
+1257	Clipboard	Bìa kẹp hồ sơ	8	104
+1260	Desk Lamp	Đèn bàn	3	128
+1261	Balloon	Bóng bay	6	119
+1262	Party Hat	Mũ dự tiệc	2	121
+1263	Gift Box	Hộp quà	4	121
+1264	Birthday Candle	Nến sinh nhật	8	121
+1266	Pinata	Piñata	4	121
+1268	Party Mask	Mặt nạ dự tiệc	5	121
+1269	Crown	Vương miện	8	121
+1270	Garland	Dây trang trí	5	121
+1271	Food Bowl	Bát ăn	1	171
+1272	Collar	Vòng cổ	1	171
+1273	Leash	Dây dắt	1	171
+1274	Pet Toy	Đồ chơi thú cưng	1	171
+1275	Pet Brush	Lược thú cưng	1	171
+1276	Pet Bed	Ổ nằm thú cưng	1	171
+1277	Carrier	Lồng vận chuyển	1	171
+1278	Pet Food	Thức ăn thú cưng	1	171
+1279	Litter Scoop	Xẻng xúc cát mèo	1	171
+1281	Flask	Bình thí nghiệm	1	112
+1284	Magnet	Nam châm	2	112
+1285	Model	Mô hình phân tử	3	112
+1286	Telescope	Kính thiên văn	1	112
+1287	Planet	Hành tinh	2	112
+1288	Rocket	Tên lửa	1	112
+1289	Astronaut	Phi hành gia	1	112
+1290	Spacecraft	Tàu vũ trụ	1	112
+1291	Thread Spool	Cuộn chỉ	1	128
+1292	Yarn Ball	Cuộn len	1	128
+1293	Pin Cushion	Gối cắm kim	1	128
+1294	Tailor Scissors	Kéo cắt vải	1	128
+1295	Button	Cúc áo	1	128
+1297	Thimble	Đê khâu	1	128
+1298	Knitting Needle	Kim đan	1	128
+1299	Fabric Roll	Cuộn vải	1	128
+1300	Sewing Machine	Máy may	1	128
+1301	Sneaker	Giày thể thao	6	101
+1302	Boots	Bốt	3	120
+1304	House Slipper	Dép đi trong nhà	3	120
+1305	Shoes	Giày	1	142
+1311	Ball	Quả bóng	15	101
+1312	Racket	Vợt	6	101
+1313	Dumbbell	Tạ tay	3	101
+1314	Jump Rope	Dây nhảy	9	102
+1315	Yoga Mat	Thảm tập yoga	4	130
+1318	Sports Glove	Găng tay thể thao	3	130
+1319	Water Bottle	Bình nước thể thao	16	102
+1320	Trophy	Cúp	8	101
+1321	Pencil	Bút chì	6	107
+1322	Pen	Bút	8	104
+1323	Eraser	Cục tẩy	7	104
+1324	Notebook	Sổ tay	7	107
+1325	Ruler	Thước kẻ	7	104
+1326	Scissors	Cái kéo	8	104
+1327	Pencil Case	Hộp bút	8	104
+1328	Stapler	Dập ghim	8	104
+1330	Glue	Keo dán	7	107
+1331	Plate	Đĩa	7	106
+1332	Bowl	Bát	5	116
+1333	Mug	Cốc có quai	10	103
+1334	Glass	Ly có chân	10	103
+1335	Cutlery	Bộ dao nĩa	9	101
+1336	Teapot	Ấm trà	5	137
+1337	Pitcher	Bình rót	4	137
+1338	Napkin Holder	Hộp đựng khăn ăn	6	137
+1339	Salt Shaker	Lọ muối	7	103
+1341	Hammer	Búa	13	102
+1342	Screw Driver	Tua vít	8	117
+1343	Wrench	Cờ lê	10	102
+1344	Pliers	Kìm	9	117
+1345	Saw	Cưa	8	102
+1346	Drill	Máy khoan	9	117
+1347	Tape Measure	Thước dây	9	117
+1348	Toolbox	Hộp dụng cụ	6	117
+1349	Paint Roller	Con lăn sơn	8	102
+1350	Flashlight	Đèn pin	12	117
+1351	Kite	Diều	8	103
+1352	Top	Áo	5	109
+1353	Wind-Up Toy	Đồ chơi lên dây cót	5	107
+1356	Puppet	Rối tay	5	109
+1357	Rocking Horse	Ngựa bập bênh	3	148
+1359	Jack-In-The-Box	Hộp hề bật	8	109
+1361	Sculpt	Tác phẩm điêu khắc	2	172
+1362	Canvas	Khung tranh vải	2	104
+1363	Paint Bucket	Thùng sơn	2	104
+1364	Shaving Tools	Dao cạo	4	110
+1365	Sand Shovel	Xẻng xúc cát	1	155
+1366	Goggles	Kính bơi	2	155
+1367	Sand Mold	Khuôn cát	1	155
+1368	Snorkel	Ống thở	2	155
+1369	Puzzle	Tranh ghép hình	10	109
+1371	Hourglass	Đồng hồ cát	9	109
+1372	Mahjong	Mạt chược	5	109
+1373	Carabiner	Móc khóa leo núi	5	106
+1374	Mug	Cốc có quai	6	144
+1375	Headlamp	Đèn đội đầu	6	106
+1376	Rope	Dây thừng	10	106
+1378	Sponge	Miếng bọt biển	1	145
+1379	Hair Dryer	Máy sấy tóc	6	105
+1380	Face Cream	Kem dưỡng da mặt	5	105
+1381	Eyeshadow	Phấn mắt	3	105
+1382	Game Console	Máy chơi game	7	103
+1383	Fruit	Trái cây	4	127
+1384	Vegetable	Rau củ	4	127
+1386	Hose Pipe	Vòi tưới vườn	3	159
+1387	Lantern	Đèn lồng	5	162
+1388	Can	Lon đồ hộp	6	127
+1390	Oil	Dầu	2	133
+1391	Tea	Trà	6	133
+1392	Sauce	Nước sốt	6	127
+1393	Coffee Bag	Túi cà phê	6	133
+1394	Pills	Viên thuốc	2	115
+1395	Doctor Tools	Dụng cụ bác sĩ	2	115
+1396	Inhaler	Bình xịt hen	2	115
+1397	Medicine Spoon	Thìa uống thuốc	2	115
+1398	Spoon	Thìa	7	103
+1399	Plastic Jar	Hộp nhựa	2	162
+1400	Peeler	Dao bào	1	168
+1402	Lunchbox	Hộp cơm	9	132
+1403	Ottoman	Ghế đôn	2	176
+1404	String Instrument	Nhạc cụ dây	1	140
+1405	Recorder	Sáo dọc	1	140
+1406	Dial Phone	Điện thoại quay số	6	113
+1407	Envelope	Phong bì	8	112
+1408	Cardboard Box	Thùng giấy	4	146
+1409	Party Horn	Kèn thổi tiệc	3	121
+1411	Microscope	Kính hiển vi	3	112
+1412	Roller Skate	Giày trượt patin	2	130
+1413	Sports Helmet	Mũ bảo hiểm thể thao	7	101
+1414	Ice Skate	Giày trượt băng	3	101
+1415	Skateboard	Ván trượt	6	102
+1416	Medal	Huy chương	8	101
+1417	Paper Tape	Băng dính giấy	7	104
+1418	Nesting Doll	Búp bê Nga	7	103
+1419	Building Block	Khối xếp hình	6	148
+1420	Toy Vehicle	Xe đồ chơi	6	125
+1421	Game cartridge	Băng trò chơi	3	158
+1422	VR headset	Kính thực tế ảo	4	118
+1423	Gramophone	Máy hát đĩa than	1	169
+1424	Typewriter	Máy đánh chữ	5	167
+1425	Baby formula	Sữa bột	1	125
+1426	Dessert cup	Cốc tráng miệng	4	103
+1427	Garden gnome	Tượng thần lùn	2	136
+1430	Gold bar	Thỏi vàng	1	167
+1431	Safe	Két sắt	1	167
+1432	Credit card	Thẻ tín dụng	10	118
+1433	Charcoal bag	Bao than	3	106
+1434	Oven mitt	Găng tay lò nướng	4	106
+1435	Light bulb	Bóng đèn	21	102
+1436	Mouse trap	Bẫy chuột	11	117
+1437	Ladder	Cái thang	6	117
+1438	Cotton swab	Tăm bông	4	110
+1439	Spice cone	Túi gia vị	2	127
+1440	Nut bag	Bao hạt	2	127
+1441	Honeycomb	Tổ ong	3	159
+1442	Bike pump	Bơm xe đạp	8	102
+1443	Bike seat	Yên xe đạp	9	101
+1444	Comic	Truyện tranh	3	119
+1445	Domino	Quân đô-mi-nô	5	109
+1446	Nachos	Bánh nachos	7	101
+1447	Neon sign	Biển đèn neon	19	101
+1448	Walkie-talkie	Bộ đàm	3	166
+1449	Gumball machine	Máy kẹo cao su	2	135
+1450	Candy cane	Kẹo gậy	5	149
+1451	Cotton candy	Kẹo bông	5	108
+1452	Pinwheel	Chong chóng	8	103
+1453	Waffle	Bánh quế	6	103
+1454	Shield	Khiên	1	153
+1455	Sword	Thanh kiếm	3	153
+1456	Torch	Ngọn đuốc	2	153
+1457	Banner	Cờ hiệu	1	153
+1458	Gauntlet	Găng tay giáp	1	153
+1459	Candlestick	Chân nến	2	153
+1460	Scepter	Quyền trượng	1	153
+1461	Ornament	Quả châu Noel	1	184
+1462	Stocking	Tất Noel	1	184
+1463	Nutcracker	Kẹp hạt dẻ	1	184
+1464	Film reel	Cuộn phim	2	114
+1465	Clapperboard	Bảng clap	4	114
+1466	Juggling pin	Chùy tung hứng	2	174
+1467	Hula hoop	Vòng lắc	6	102
+1468	Megaphone	Loa cầm tay	9	119
+1469	Abacus	Bàn tính	4	124
+1470	Bell	Chuông	6	104
+1471	Sharpener	Gọt bút chì	2	165
+1472	Scrub Brush	Bàn chải cọ	1	145
+1474	Trading card	Thẻ sưu tầm	2	172
+1476	Brick	Viên gạch	4	144
+1477	Hair scissors	Kéo cắt tóc	2	105
+1478	Nail clipper	Bấm móng tay	6	105
+1479	Tooth model	Mô hình răng	1	115
+1480	Floss	Chỉ nha khoa	2	115
+1481	Mouthwash	Nước súc miệng	2	115
+1483	Medical gloves	Găng tay y tế	1	115
+1484	Magnifier	Kính lúp	10	112
+1485	Pipe	Tẩu thuốc	3	124
+1486	Dinosaur	Khủng long	2	129
+1487	Easter egg	Trứng Phục Sinh	1	163
+1488	Wreath	Vòng hoa	1	163
+1489	Earbuds	Tai nghe nhét tai	6	118
+1490	Castle key	Chìa khóa lâu đài	1	153
+1491	Padlock	Ổ khóa	15	111
+1492	Shoehorn	Cây đón gót	3	120
+1493	Keychain	Móc khóa	9	110
+1494	Hay bale	Kiện rơm	1	162
+1495	Horseshoe	Móng ngựa	3	137
+1496	French fries	Khoai tây chiên	4	108
+1497	Hot dog	Bánh mì xúc xích	4	135
+1498	Milkshake	Sữa lắc	13	101
+1499	Onion rings	Hành tây chiên	6	114
+1500	Fire extinguisher	Bình chữa cháy	6	102
+1502	Fishing rod	Cần câu	4	144
+1503	Flower	Bông hoa	16	101
+1504	Pool cue	Gậy bi-a	3	137
+1505	Dart	Phi tiêu	6	101
+1506	Dartboard	Bảng phi tiêu	1	160
+1507	Bowling pin	Ki bowling	7	101
+1509	Gas can	Can xăng	2	144
+1510	Windshield wiper	Cần gạt nước	2	144
+1512	Road sign	Biển báo	1	193
+1514	Tire	Lốp xe	2	141
+1515	Rake	Cái cào	4	159
+1516	Garden Scissors	Kéo tỉa cành	5	159
+1517	Shovel	Cái xẻng	3	163
+1518	Gem	Đá quý	4	131
+1519	Golf club	Gậy golf	3	157
+1520	Golf bag	Túi golf	4	102
+1521	Golf flag	Cờ golf	4	102
+1522	Bottled Drink	Nước đóng chai	14	101
+1523	Pumpkin	Bí ngô	1	173
+1524	Witch hat	Mũ phù thủy nữ	1	173
+1525	Candy bucket	Xô đựng kẹo	1	173
+1526	Spider	Con nhện	2	164
+1527	Syringe	Ống tiêm	2	115
+1528	Ice cream	Kem	3	108
+1530	Apron	Tạp dề	4	104
+1531	Burger	Bánh burger	3	108
+1533	Sandwich	Bánh mì kẹp	9	106
+1534	Paper cup	Cốc giấy	9	106
+1535	Tongs	Kẹp gắp	1	168
+1536	Kettle	Ấm đun nước	4	150
+1539	Lighthouse	Ngọn hải đăng	1	178
+1540	Bouquet	Bó hoa	9	127
+1541	Poster	Áp phích	3	182
+1542	Crystal ball	Quả cầu pha lê	2	119
+1543	Potion	Thuốc phép	2	119
+1544	Pickaxe	Cuốc chim	5	131
+1545	Helmet	Mũ bảo hộ	3	144
+1546	Dynamite	Thuốc nổ	6	117
+1547	Cassette	Băng cát-xét	1	140
+1548	CD	Đĩa CD	1	140
+1549	Record	Đĩa than	5	129
+1550	Radio	Radio	1	140
+1551	Card reader	Máy quẹt thẻ	20	102
+1552	Printer	Máy in	4	124
+1553	Candy	Kẹo	5	108
+1554	Candy jar	Hũ kẹo	8	119
+1555	Lollipop	Kẹo mút	11	108
+1556	Chocolate	Sô-cô-la	6	108
+1557	Popcorn	Bỏng ngô	12	119
+1558	Animal cage	Lồng thú	1	171
+1559	Fish tank	Bể cá	1	171
+1560	Tripod	Chân máy ảnh	3	114
+1562	Frisbee	Đĩa bay	12	103
+1563	Treasure map	Bản đồ kho báu	2	113
+1568	Handcuffs	Còng tay	2	124
+1569	Badge	Huy hiệu	1	165
+1570	Traffic cone	Cọc giao thông	1	165
+1572	Postcard	Bưu thiếp	7	124
+1573	Battery	Pin	10	117
+1575	Robot	Robot	7	109
+1576	Drone	Flycam	9	103
+1578	Ticket	Vé	15	104
+1579	Sonar	Máy sonar	6	140
+1581	Sushi	Sushi	6	103
+1582	Chopsticks	Đũa	4	108
+1584	Plush toy	Thú nhồi bông	5	109
+1585	Scrunchie	Dây buộc tóc	6	105
+1587	Fan	Quạt	6	120
+1588	Fashion doll	Búp bê thời trang	6	103
+1589	Veil	Khăn voan	5	119
+1590	Sled	Xe trượt tuyết	2	157
+1591	Snowboard	Ván trượt tuyết	6	101
+1592	Ski pole	Gậy trượt tuyết	1	176
+1593	Wood plank	Tấm ván gỗ	4	126
+1594	Nail box	Hộp đinh	5	117
+1595	Quill pen	Bút lông ngỗng	5	113
+1596	Key	Chìa khóa	17	110
+1597	Chips	Khoai chiên	6	103
