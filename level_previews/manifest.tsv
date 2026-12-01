@@ -1,0 +1,201 @@
+level	full	cover	web	thumb	title	background	difficulty	time_s	orders	items	types	new_types	free0	free0_pct	buried_pct	layers	search_free	dr_mean	ord_short	sim_stuck	sim_tray_max	sim_pass	est	milestone
+1	full/level_001.jpg	cover/level_001.jpg	web/level_001.jpg	thumb/level_001.jpg	Study	study	Normal	90	5	26	5	5	14	53.8	23.1	1.46	2.5	2.9	5	0	0	Có	3	Tutorial chạm
+2	full/level_002.jpg	cover/level_002.jpg	web/level_002.jpg	thumb/level_002.jpg	Bedroom	bedroom	Normal	165	20	80	15	14	41	51.2	17.5	1.43	5.9	9.0	9	4	1	Có	8	Tutorial pinch-zoom · mở ×2 coin bằng quảng cáo · hỏi đánh giá
+3	full/level_003.jpg	cover/level_003.jpg	web/level_003.jpg	thumb/level_003.jpg	Living room	living_room	Normal	360	43	209	23	14	65	31.1	34.0	1.57	7.9	13.2	18	8	3	Có	35	Camera tour phòng (từ level 3)
+4	full/level_004.jpg	cover/level_004.jpg	web/level_004.jpg	thumb/level_004.jpg	Classroom	classroom	Hard	360	48	202	16	9	52	25.7	41.1	1.71	7.4	10.2	15	6	5	Không	25	Level Hard đầu tiên
+5	full/level_005.jpg	cover/level_005.jpg	web/level_005.jpg	thumb/level_005.jpg	Kitchen	kitchen	Normal	360	48	201	20	10	88	43.8	22.4	1.38	8.5	11.6	10	3	1	Có	21	
+6	full/level_006.jpg	cover/level_006.jpg	web/level_006.jpg	thumb/level_006.jpg	Cinema	cinema	Normal	330	44	181	18	7	73	40.3	33.7	1.34	9.0	11.5	17	8	2	Có	37	Hỏi đánh giá
+7	full/level_007.jpg	cover/level_007.jpg	web/level_007.jpg	thumb/level_007.jpg	Indoor playground	indoor_playground	Normal	315	43	172	28	17	62	36.0	28.5	1.35	10.3	15.9	19	9	3	Có	52	
+8	full/level_008.jpg	cover/level_008.jpg	web/level_008.jpg	thumb/level_008.jpg	Pet shop	pet_shop	Normal	345	46	196	23	11	73	37.2	28.6	1.45	9.7	13.7	16	5	2	Có	36	
+9	full/level_009.jpg	cover/level_009.jpg	web/level_009.jpg	thumb/level_009.jpg	Party room	party_room	Super Hard	345	50	191	35	18	67	35.1	36.6	1.5	11.8	20.7	17	7	3	Có	65	Level Super Hard đầu tiên · tutorial hồ sơ
+10	full/level_010.jpg	cover/level_010.jpg	web/level_010.jpg	thumb/level_010.jpg	Bakery	bakery	Normal	345	46	200	20	8	73	36.5	27.5	1.5	8.0	12.0	15	3	2	Có	21	Mở EGO bằng quảng cáo · hỏi đánh giá · level đầu vòng lặp
+11	full/level_011.jpg	cover/level_011.jpg	web/level_011.jpg	thumb/level_011.jpg	TV room	tv_room	Normal	330	45	183	27	9	75	41.0	20.8	1.31	11.8	15.3	19	7	3	Có	51	
+12	full/level_012.jpg	cover/level_012.jpg	web/level_012.jpg	thumb/level_012.jpg	Train station	train_station	Normal	345	48	199	20	4	72	36.2	42.2	1.87	8.1	13.4	16	8	3	Có	39	
+13	full/level_013.jpg	cover/level_013.jpg	web/level_013.jpg	thumb/level_013.jpg	Front porch	front_porch	Normal	345	49	192	37	20	49	25.5	48.4	2.01	9.4	21.2	27	13	3	Có	72	
+14	full/level_014.jpg	cover/level_014.jpg	web/level_014.jpg	thumb/level_014.jpg	Art studio	art_studio	Hard	345	47	191	24	7	51	26.7	52.9	2.07	6.8	14.0	19	12	3	Có	46	
+15	full/level_015.jpg	cover/level_015.jpg	web/level_015.jpg	thumb/level_015.jpg	Lobby	lobby	Normal	345	51	200	26	7	66	33.0	34.5	1.49	10.9	15.1	15	3	1	Có	42	
+16	full/level_016.jpg	cover/level_016.jpg	web/level_016.jpg	thumb/level_016.jpg	Spa	spa	Normal	360	51	207	24	5	65	31.4	37.2	1.53	9.7	14.6	15	4	2	Có	38	
+17	full/level_017.jpg	cover/level_017.jpg	web/level_017.jpg	thumb/level_017.jpg	Plant shop	plant_shop	Normal	360	46	201	28	5	51	25.4	50.7	1.85	10.0	15.7	26	11	2	Có	61	
+18	full/level_018.jpg	cover/level_018.jpg	web/level_018.jpg	thumb/level_018.jpg	Meeting room	meeting_room	Normal	330	47	187	27	2	61	32.6	39.6	1.57	9.5	15.2	21	7	2	Có	46	
+19	full/level_019.jpg	cover/level_019.jpg	web/level_019.jpg	thumb/level_019.jpg	Blue dorm room	blue_dorm_room	Super Hard	345	47	195	35	6	42	21.5	49.2	1.74	11.1	20.0	30	17	4	Có	87	
+20	full/level_020.jpg	cover/level_020.jpg	web/level_020.jpg	thumb/level_020.jpg	BBQ restaurant	bbq_restaurant	Normal	330	44	190	18	6	67	35.3	22.6	1.4	9.1	12.5	13	5	2	Có	30	
+21	full/level_021.jpg	cover/level_021.jpg	web/level_021.jpg	thumb/level_021.jpg	Clothing boutique	clothing_boutique	Normal	360	50	202	20	2	56	27.7	49.0	1.95	8.2	13.3	20	6	2	Có	37	
+22	full/level_022.jpg	cover/level_022.jpg	web/level_022.jpg	thumb/level_022.jpg	Vintage photo studio	vintage_photo_studio	Normal	345	52	198	25	1	34	17.2	55.1	2.1	8.1	16.3	12	4	1	Có	39	
+23	full/level_023.jpg	cover/level_023.jpg	web/level_023.jpg	thumb/level_023.jpg	Gaming café	gaming_cafe	Normal	360	47	203	27	3	71	35.0	24.1	1.36	10.3	15.9	21	7	2	Có	46	
+24	full/level_024.jpg	cover/level_024.jpg	web/level_024.jpg	thumb/level_024.jpg	Warehouse	warehouse	Hard	315	46	180	29	9	73	40.6	27.8	1.34	12.1	17.6	19	8	4	Có	61	
+25	full/level_025.jpg	cover/level_025.jpg	web/level_025.jpg	thumb/level_025.jpg	Home gym	home_gym	Normal	330	47	186	28	2	82	44.1	17.2	1.26	11.0	16.9	17	3	3	Có	41	Bắt đầu interstitial (CurrentLevel > 24) · mời No Ads
+26	full/level_026.jpg	cover/level_026.jpg	web/level_026.jpg	thumb/level_026.jpg	Shoe and key repair	shoe_and_key_repair	Normal	330	46	187	22	5	58	31.0	41.7	1.6	9.6	14.0	20	5	2	Có	41	
+27	full/level_027.jpg	cover/level_027.jpg	web/level_027.jpg	thumb/level_027.jpg	Tea room	tea_room	Normal	360	49	206	22	1	66	32.0	43.7	1.71	8.8	13.8	19	3	1	Có	33	
+28	full/level_028.jpg	cover/level_028.jpg	web/level_028.jpg	thumb/level_028.jpg	Scooter garage	scooter_garage	Normal	360	55	207	23	4	47	22.7	56.0	2.14	8.6	14.8	23	9	3	Có	50	
+29	full/level_029.jpg	cover/level_029.jpg	web/level_029.jpg	thumb/level_029.jpg	Candy store	candy_store	Super Hard	285	37	153	24	3	47	30.7	39.9	1.56	9.1	14.2	20	11	3	Có	51	
+30	full/level_030.jpg	cover/level_030.jpg	web/level_030.jpg	thumb/level_030.jpg	Mini market	mini_market	Normal	315	41	176	17	2	76	43.2	21.0	1.32	9.4	11.4	18	7	2	Có	33	Hỏi đánh giá
+31	full/level_031.jpg	cover/level_031.jpg	web/level_031.jpg	thumb/level_031.jpg	Aquarium bedroom	aquarium_bedroom	Normal	345	47	196	19	2	57	29.1	43.9	1.6	8.7	13.0	13	3	3	Có	30	
+32	full/level_032.jpg	cover/level_032.jpg	web/level_032.jpg	thumb/level_032.jpg	Factory	factory	Normal	360	53	208	23	0	55	26.4	44.2	1.75	9.7	14.6	23	7	2	Có	47	
+33	full/level_033.jpg	cover/level_033.jpg	web/level_033.jpg	thumb/level_033.jpg	Balcony	balcony	Normal	330	45	188	21	0	64	34.0	31.9	1.48	7.6	12.9	9	4	3	Có	24	
+34	full/level_034.jpg	cover/level_034.jpg	web/level_034.jpg	thumb/level_034.jpg	Attic	attic	Hard	360	55	202	27	0	44	21.8	49.0	1.91	9.6	16.9	23	8	3	Có	54	
+35	full/level_035.jpg	cover/level_035.jpg	web/level_035.jpg	thumb/level_035.jpg	Storage room	storage_room	Normal	360	50	202	26	0	48	23.8	46.0	1.81	8.7	15.3	25	12	2	Có	55	
+36	full/level_036.jpg	cover/level_036.jpg	web/level_036.jpg	thumb/level_036.jpg	Plant studio	plant_studio	Normal	285	39	160	23	5	51	31.9	38.1	1.73	8.7	13.3	15	6	2	Có	36	
+37	full/level_037.jpg	cover/level_037.jpg	web/level_037.jpg	thumb/level_037.jpg	Ice cream truck	ice_cream_truck	Normal	360	50	205	19	0	86	42.0	30.2	1.47	9.1	12.6	21	12	3	Có	47	
+38	full/level_038.jpg	cover/level_038.jpg	web/level_038.jpg	thumb/level_038.jpg	Entryway	entryway	Normal	330	44	181	25	0	70	38.7	24.3	1.35	10.3	14.7	10	3	2	Có	36	
+39	full/level_039.jpg	cover/level_039.jpg	web/level_039.jpg	thumb/level_039.jpg	Modern kitchen	modern_kitchen	Super Hard	360	53	202	25	2	54	26.7	44.6	1.71	9.5	15.3	22	8	3	Có	49	
+40	full/level_040.jpg	cover/level_040.jpg	web/level_040.jpg	thumb/level_040.jpg	Bank	bank	Normal	345	51	200	18	4	79	39.5	27.0	1.5	9.6	13.1	14	3	2	Có	30	
+41	full/level_041.jpg	cover/level_041.jpg	web/level_041.jpg	thumb/level_041.jpg	Claw machines	claw_machines	Normal	330	51	185	27	4	42	22.7	47.6	1.81	10.6	17.1	14	6	2	Có	54	
+42	full/level_042.jpg	cover/level_042.jpg	web/level_042.jpg	thumb/level_042.jpg	Help desk	help_desk	Normal	360	49	201	26	0	58	28.9	47.3	1.95	9.0	15.9	24	12	5	Không	58	
+43	full/level_043.jpg	cover/level_043.jpg	web/level_043.jpg	thumb/level_043.jpg	Backyard BBQ	backyard_bbq	Normal	330	43	190	21	2	72	37.9	34.7	1.45	9.5	13.2	24	7	2	Có	41	
+44	full/level_044.jpg	cover/level_044.jpg	web/level_044.jpg	thumb/level_044.jpg	Walk-in closet	walk_in_closet	Hard	345	49	192	26	2	72	37.5	31.2	1.44	10.6	15.6	16	7	3	Có	49	
+45	full/level_045.jpg	cover/level_045.jpg	web/level_045.jpg	thumb/level_045.jpg	Garden wedding	garden_wedding	Normal	315	46	179	29	0	85	47.5	21.8	1.33	10.2	15.1	12	6	2	Có	41	
+46	full/level_046.jpg	cover/level_046.jpg	web/level_046.jpg	thumb/level_046.jpg	Kitchenware shop	kitchenware_shop	Normal	360	46	203	19	1	49	24.1	42.9	1.66	8.6	12.2	20	8	3	Có	40	
+47	full/level_047.jpg	cover/level_047.jpg	web/level_047.jpg	thumb/level_047.jpg	Dining room	dining_room_2	Normal	345	48	197	26	0	90	45.7	19.3	1.37	10.6	15.5	9	3	1	Có	37	
+48	full/level_048.jpg	cover/level_048.jpg	web/level_048.jpg	thumb/level_048.jpg	Dog yard	dog_yard	Normal	345	46	197	23	3	63	32.0	36.5	1.53	9.9	13.3	19	9	2	Có	48	
+49	full/level_049.jpg	cover/level_049.jpg	web/level_049.jpg	thumb/level_049.jpg	Sunroom	sunroom	Super Hard	345	44	198	28	1	53	26.8	33.3	1.55	10.3	16.0	25	12	4	Có	60	
+50	full/level_050.jpg	cover/level_050.jpg	web/level_050.jpg	thumb/level_050.jpg	Showroom	showroom	Normal	360	55	204	20	1	54	26.5	42.2	1.77	9.0	13.4	15	5	1	Có	37	
+51	full/level_051.jpg	cover/level_051.jpg	web/level_051.jpg	thumb/level_051.jpg	Private office	private_office	Normal	360	47	202	28	0	62	30.7	38.6	1.52	11.1	16.3	19	7	2	Có	55	
+52	full/level_052.jpg	cover/level_052.jpg	web/level_052.jpg	thumb/level_052.jpg	Craft workshop	craft_workshop	Normal	345	52	196	21	0	51	26.0	44.9	1.97	8.4	13.6	17	6	2	Có	37	
+53	full/level_053.jpg	cover/level_053.jpg	web/level_053.jpg	thumb/level_053.jpg	Kids' bedroom	kids_bedroom	Normal	330	47	188	28	1	76	40.4	22.9	1.33	10.8	16.2	16	6	1	Có	47	
+54	full/level_054.jpg	cover/level_054.jpg	web/level_054.jpg	thumb/level_054.jpg	Coffee bar	coffee_bar	Hard	330	45	190	21	0	77	40.5	27.9	1.52	9.9	13.0	17	12	3	Có	51	
+55	full/level_055.jpg	cover/level_055.jpg	web/level_055.jpg	thumb/level_055.jpg	Retro arcade	retro_arcade	Normal	360	50	202	20	0	70	34.7	29.7	1.41	9.8	12.8	16	6	3	Có	38	
+56	full/level_056.jpg	cover/level_056.jpg	web/level_056.jpg	thumb/level_056.jpg	Gift shop	gift_shop	Normal	345	45	200	19	2	52	26.0	45.5	1.87	7.4	11.9	18	8	3	Có	34	
+57	full/level_057.jpg	cover/level_057.jpg	web/level_057.jpg	thumb/level_057.jpg	Teppanyaki bar	teppanyaki_bar	Normal	360	48	208	19	0	98	47.1	25.0	1.43	9.5	12.5	13	2	1	Có	26	
+58	full/level_058.jpg	cover/level_058.jpg	web/level_058.jpg	thumb/level_058.jpg	Record store	record_store	Normal	345	50	198	21	1	58	29.3	42.9	1.58	8.7	13.5	14	7	2	Có	40	
+59	full/level_059.jpg	cover/level_059.jpg	web/level_059.jpg	thumb/level_059.jpg	Makeup room	makeup_room	Super Hard	345	49	193	28	0	74	38.3	24.4	1.43	10.8	16.5	24	11	3	Có	58	
+60	full/level_060.jpg	cover/level_060.jpg	web/level_060.jpg	thumb/level_060.jpg	Cafeteria	cafeteria	Normal	345	46	193	17	0	79	40.9	29.0	1.43	8.5	11.3	9	4	1	Có	24	Hỏi đánh giá
+61	full/level_061.jpg	cover/level_061.jpg	web/level_061.jpg	thumb/level_061.jpg	Barbershop	barbershop	Normal	345	50	199	36	5	79	39.7	30.7	1.44	12.6	20.5	16	4	2	Có	60	
+62	full/level_062.jpg	cover/level_062.jpg	web/level_062.jpg	thumb/level_062.jpg	Billiards bar	billiards_bar	Normal	345	46	194	21	0	61	31.4	43.3	1.8	8.3	13.1	17	10	2	Có	44	
+63	full/level_063.jpg	cover/level_063.jpg	web/level_063.jpg	thumb/level_063.jpg	Grocery store	grocery_store	Normal	345	45	200	18	1	79	39.5	29.5	1.47	8.4	12.0	19	9	2	Có	36	
+64	full/level_064.jpg	cover/level_064.jpg	web/level_064.jpg	thumb/level_064.jpg	Variety store	variety_store	Hard	360	48	207	23	7	94	45.4	22.7	1.35	9.7	13.3	17	7	2	Có	38	
+65	full/level_065.jpg	cover/level_065.jpg	web/level_065.jpg	thumb/level_065.jpg	Breakfast bar	breakfast_bar	Normal	360	47	204	18	0	99	48.5	24.5	1.4	7.8	11.8	11	4	1	Có	21	
+66	full/level_066.jpg	cover/level_066.jpg	web/level_066.jpg	thumb/level_066.jpg	Airport check-in	airport_check_in	Normal	345	50	197	21	0	60	30.5	45.2	1.75	8.6	14.2	19	6	3	Có	40	
+67	full/level_067.jpg	cover/level_067.jpg	web/level_067.jpg	thumb/level_067.jpg	Burger diner	burger_diner	Normal	345	50	200	23	1	59	29.5	37.0	1.56	9.4	14.0	12	1	1	Có	29	
+68	full/level_068.jpg	cover/level_068.jpg	web/level_068.jpg	thumb/level_068.jpg	Copper hot pot	copper_hot_pot	Normal	360	51	208	20	0	68	32.7	49.0	1.98	9.4	13.3	20	8	3	Có	47	
+69	full/level_069.jpg	cover/level_069.jpg	web/level_069.jpg	thumb/level_069.jpg	Produce market	produce_market	Super Hard	345	49	198	20	0	74	37.4	28.3	1.39	9.7	13.8	10	4	2	Có	34	
+70	full/level_070.jpg	cover/level_070.jpg	web/level_070.jpg	thumb/level_070.jpg	Dining room	dining_room	Normal	330	46	182	24	1	101	55.5	12.6	1.23	10.3	12.9	13	6	1	Có	35	
+71	full/level_071.jpg	cover/level_071.jpg	web/level_071.jpg	thumb/level_071.jpg	Classic barbershop	classic_barbershop	Normal	345	43	199	21	0	94	47.2	16.1	1.28	9.3	12.2	10	3	2	Có	24	
+72	full/level_072.jpg	cover/level_072.jpg	web/level_072.jpg	thumb/level_072.jpg	Fireplace living room	fireplace_living_room	Normal	360	45	202	26	0	57	28.2	38.1	1.68	8.1	15.6	10	1	1	Có	26	
+73	full/level_073.jpg	cover/level_073.jpg	web/level_073.jpg	thumb/level_073.jpg	Basement	basement	Normal	345	49	194	34	0	54	27.8	40.2	1.76	9.9	18.8	27	14	3	Có	70	
+74	full/level_074.jpg	cover/level_074.jpg	web/level_074.jpg	thumb/level_074.jpg	Hot pot restaurant	hot_pot_restaurant	Hard	375	56	217	24	0	76	35.0	40.1	1.71	10.3	15.7	21	7	2	Có	51	
+75	full/level_075.jpg	cover/level_075.jpg	web/level_075.jpg	thumb/level_075.jpg	Nail salon	nail_salon	Normal	345	47	194	35	4	92	47.4	20.6	1.38	11.7	18.5	22	6	2	Có	54	
+76	full/level_076.jpg	cover/level_076.jpg	web/level_076.jpg	thumb/level_076.jpg	Photo studio	photo_studio	Normal	360	50	204	22	0	71	34.8	34.3	1.67	9.4	15.7	15	5	2	Có	40	
+77	full/level_077.jpg	cover/level_077.jpg	web/level_077.jpg	thumb/level_077.jpg	Office	office	Normal	345	41	196	16	0	79	40.3	34.2	1.41	8.5	10.5	16	7	3	Có	31	
+78	full/level_078.jpg	cover/level_078.jpg	web/level_078.jpg	thumb/level_078.jpg	Log cabin	log_cabin	Normal	360	52	207	25	1	44	21.3	43.0	1.75	8.4	15.6	31	10	2	Có	49	
+79	full/level_079.jpg	cover/level_079.jpg	web/level_079.jpg	thumb/level_079.jpg	Executive office	executive_office	Super Hard	330	46	183	30	1	59	32.2	31.7	1.46	11.5	16.5	24	15	4	Có	72	
+80	full/level_080.jpg	cover/level_080.jpg	web/level_080.jpg	thumb/level_080.jpg	Pastel shop	pastel_shop	Normal	330	40	185	18	0	78	42.2	21.1	1.28	10.3	10.7	19	7	1	Có	36	
+81	full/level_081.jpg	cover/level_081.jpg	web/level_081.jpg	thumb/level_081.jpg	Music studio	music_studio	Normal	330	46	190	19	1	63	33.2	35.3	1.54	7.7	13.2	14	3	1	Có	24	
+82	full/level_082.jpg	cover/level_082.jpg	web/level_082.jpg	thumb/level_082.jpg	Fireworks shop	fireworks_shop	Normal	345	47	195	20	2	47	24.1	45.6	1.68	7.5	12.2	13	6	2	Có	31	
+83	full/level_083.jpg	cover/level_083.jpg	web/level_083.jpg	thumb/level_083.jpg	Dance arcade	dance_arcade	Normal	345	50	199	22	0	70	35.2	38.2	1.73	9.0	14.1	18	6	2	Có	39	
+84	full/level_084.jpg	cover/level_084.jpg	web/level_084.jpg	thumb/level_084.jpg	Pool deck	pool_deck	Hard	345	48	196	25	6	78	39.8	25.0	1.42	9.8	15.6	14	4	1	Có	37	
+85	full/level_085.jpg	cover/level_085.jpg	web/level_085.jpg	thumb/level_085.jpg	Pink dorm room	pink_dorm_room	Normal	345	50	200	28	0	58	29.0	43.5	1.59	9.4	17.3	17	6	2	Có	48	
+86	full/level_086.jpg	cover/level_086.jpg	web/level_086.jpg	thumb/level_086.jpg	Character shop	character_shop	Normal	315	45	180	17	0	80	44.4	19.4	1.25	9.8	11.4	17	5	1	Có	30	
+87	full/level_087.jpg	cover/level_087.jpg	web/level_087.jpg	thumb/level_087.jpg	Laundromat	laundromat	Normal	360	56	209	29	3	47	22.5	54.1	2.04	9.1	18.8	22	6	1	Có	52	
+88	full/level_088.jpg	cover/level_088.jpg	web/level_088.jpg	thumb/level_088.jpg	Clinic	clinic	Normal	330	43	186	21	3	80	43.0	24.7	1.36	9.3	13.3	10	1	1	Có	24	
+89	full/level_089.jpg	cover/level_089.jpg	web/level_089.jpg	thumb/level_089.jpg	Game room	game_room	Super Hard	300	44	168	23	0	56	33.3	38.1	1.6	10.6	14.1	15	9	2	Có	53	
+90	full/level_090.jpg	cover/level_090.jpg	web/level_090.jpg	thumb/level_090.jpg	Vlog room	vlog_room	Normal	315	48	180	35	0	66	36.7	33.9	1.48	11.4	19.7	19	5	1	Có	57	
+91	full/level_091.jpg	cover/level_091.jpg	web/level_091.jpg	thumb/level_091.jpg	Cinema lobby	cinema_lobby	Normal	345	50	198	19	0	49	24.7	51.0	1.9	9.5	13.0	24	13	4	Có	58	
+92	full/level_092.jpg	cover/level_092.jpg	web/level_092.jpg	thumb/level_092.jpg	Kids' activity room	kids_activity_room	Normal	345	46	200	20	1	67	33.5	36.0	1.61	8.6	12.6	12	5	2	Có	32	
+93	full/level_093.jpg	cover/level_093.jpg	web/level_093.jpg	thumb/level_093.jpg	Stationery store	stationery_store	Normal	345	48	195	26	2	79	40.5	28.7	1.44	10.6	15.9	14	5	2	Có	44	
+94	full/level_094.jpg	cover/level_094.jpg	web/level_094.jpg	thumb/level_094.jpg	Patio	patio	Hard	345	49	191	25	0	41	21.5	47.1	1.88	8.7	15.2	24	13	3	Có	58	
+95	full/level_095.jpg	cover/level_095.jpg	web/level_095.jpg	thumb/level_095.jpg	Bus stop	bus_stop	Normal	360	57	206	19	0	46	22.3	55.3	2.0	8.3	13.4	28	5	2	Có	37	
+96	full/level_096.jpg	cover/level_096.jpg	web/level_096.jpg	thumb/level_096.jpg	Antique shop	antique_shop	Normal	360	48	201	22	1	56	27.9	39.3	1.75	8.3	13.5	18	6	2	Có	35	
+97	full/level_097.jpg	cover/level_097.jpg	web/level_097.jpg	thumb/level_097.jpg	Sewing room	sewing_room	Normal	345	54	200	24	0	63	31.5	41.0	1.74	8.9	15.4	16	4	2	Có	37	
+98	full/level_098.jpg	cover/level_098.jpg	web/level_098.jpg	thumb/level_098.jpg	Auto repair garage	auto_repair_garage	Normal	360	52	207	25	4	57	27.5	51.2	2.23	8.5	14.8	26	6	2	Có	42	
+99	full/level_099.jpg	cover/level_099.jpg	web/level_099.jpg	thumb/level_099.jpg	Campsite	campsite	Super Hard	345	49	200	23	0	60	30.0	37.5	1.71	9.3	14.3	25	11	3	Có	51	
+100	full/level_100.jpg	cover/level_100.jpg	web/level_100.jpg	thumb/level_100.jpg	Office kitchenette	office_kitchenette	Normal	360	46	205	19	0	86	42.0	25.4	1.34	9.8	12.7	16	8	2	Có	41	Hỏi đánh giá · hết đợt 1
+101	full/level_101.jpg	cover/level_101.jpg	web/level_101.jpg	thumb/level_101.jpg	Bowling	bowling	Normal	345	49	200	23	23	45	22.5	51.0	2.07	7.7	14.8	20	8	2	Có	42	Đợt level 2 bắt đầu (200 món / 345 giây cố định)
+102	full/level_102.jpg	cover/level_102.jpg	web/level_102.jpg	thumb/level_102.jpg	Bike Shop	bike_shop	Normal	345	56	200	23	16	32	16.0	58.5	2.81	8.1	16.7	34	11	2	Có	56	
+103	full/level_103.jpg	cover/level_103.jpg	web/level_103.jpg	thumb/level_103.jpg	Picnic	picnic	Normal	345	48	200	23	21	68	34.0	27.5	1.47	7.7	15.3	8	2	1	Có	23	
+104	full/level_104.jpg	cover/level_104.jpg	web/level_104.jpg	thumb/level_104.jpg	Art	art	Hard	345	57	200	23	22	72	36.0	32.5	1.56	9.6	15.3	13	4	2	Có	38	
+105	full/level_105.jpg	cover/level_105.jpg	web/level_105.jpg	thumb/level_105.jpg	Cosmetics	cosmetics	Normal	345	46	200	23	21	74	37.0	20.0	1.31	9.1	15.4	4	3	2	Có	30	
+106	full/level_106.jpg	cover/level_106.jpg	web/level_106.jpg	thumb/level_106.jpg	Barbecue	barbecue	Normal	345	46	200	23	15	65	32.5	30.5	1.6	8.5	14.6	17	11	2	Có	46	
+107	full/level_107.jpg	cover/level_107.jpg	web/level_107.jpg	thumb/level_107.jpg	Stationery	stationery	Normal	345	47	200	23	9	75	37.5	24.0	1.47	8.7	15.1	11	6	2	Có	35	
+108	full/level_108.jpg	cover/level_108.jpg	web/level_108.jpg	thumb/level_108.jpg	Ice Cream	ice_cream	Normal	345	49	200	23	12	77	38.5	22.0	1.35	9.3	15.2	12	7	3	Có	40	
+109	full/level_109.jpg	cover/level_109.jpg	web/level_109.jpg	thumb/level_109.jpg	Books and Games	books_games	Super Hard	345	51	200	23	18	57	28.5	37.5	1.69	9.5	15.6	20	12	3	Có	57	
+110	full/level_110.jpg	cover/level_110.jpg	web/level_110.jpg	thumb/level_110.jpg	Bathroom	bathroom_2	Normal	345	46	200	23	10	68	34.0	26.0	1.42	9.0	15.3	10	4	1	Có	33	
+111	full/level_111.jpg	cover/level_111.jpg	web/level_111.jpg	thumb/level_111.jpg	Barber Shop	barber_shop	Normal	345	48	200	23	3	69	34.5	33.0	1.49	8.9	15.1	14	8	2	Có	43	
+112	full/level_112.jpg	cover/level_112.jpg	web/level_112.jpg	thumb/level_112.jpg	Science	science	Normal	345	47	200	23	12	71	35.5	35.0	1.51	8.6	14.8	10	5	1	Có	35	
+113	full/level_113.jpg	cover/level_113.jpg	web/level_113.jpg	thumb/level_113.jpg	Writer Room	writer_room	Normal	345	47	200	23	6	69	34.5	30.5	1.55	8.3	15.1	13	5	2	Có	33	
+114	full/level_114.jpg	cover/level_114.jpg	web/level_114.jpg	thumb/level_114.jpg	Cinema	cinema_2	Hard	345	51	200	23	8	52	26.0	42.0	1.76	7.7	15.5	18	7	2	Có	39	
+115	full/level_115.jpg	cover/level_115.jpg	web/level_115.jpg	thumb/level_115.jpg	Dentist	dentist	Normal	345	46	200	23	13	64	32.0	33.5	1.63	8.8	15.6	15	5	2	Có	37	
+116	full/level_116.jpg	cover/level_116.jpg	web/level_116.jpg	thumb/level_116.jpg	Bakery	bakery_2	Normal	345	47	200	23	6	70	35.0	25.0	1.4	8.6	14.8	10	4	2	Có	30	
+117	full/level_117.jpg	cover/level_117.jpg	web/level_117.jpg	thumb/level_117.jpg	Tools	tools	Normal	345	48	200	23	14	59	29.5	34.0	1.5	11.0	15.3	22	11	4	Có	60	
+118	full/level_118.jpg	cover/level_118.jpg	web/level_118.jpg	thumb/level_118.jpg	Electronics	electronics	Normal	345	46	200	23	8	82	41.0	32.5	1.48	8.9	14.7	6	2	2	Có	29	
+119	full/level_119.jpg	cover/level_119.jpg	web/level_119.jpg	thumb/level_119.jpg	Magic Show	magic_show	Super Hard	345	49	200	23	10	55	27.5	46.0	1.84	9.1	15.7	17	6	2	Có	44	
+120	full/level_120.jpg	cover/level_120.jpg	web/level_120.jpg	thumb/level_120.jpg	Shoes	shoes	Normal	345	50	200	23	10	58	29.0	49.5	1.91	8.2	15.6	15	8	2	Có	46	
+121	full/level_121.jpg	cover/level_121.jpg	web/level_121.jpg	thumb/level_121.jpg	Party	party	Normal	345	48	200	23	8	60	30.0	34.0	1.58	8.3	15.1	13	6	2	Có	36	
+122	full/level_122.jpg	cover/level_122.jpg	web/level_122.jpg	thumb/level_122.jpg	Health	health	Normal	345	47	200	23	3	66	33.0	39.5	1.53	8.3	15.1	12	3	2	Có	32	
+123	full/level_123.jpg	cover/level_123.jpg	web/level_123.jpg	thumb/level_123.jpg	Theater	theater	Normal	345	49	200	23	1	52	26.0	47.5	1.84	7.4	15.7	9	4	1	Có	33	
+124	full/level_124.jpg	cover/level_124.jpg	web/level_124.jpg	thumb/level_124.jpg	Detective	detective	Hard	345	48	200	23	5	56	28.0	41.5	1.64	8.1	15.2	11	3	3	Có	31	
+125	full/level_125.jpg	cover/level_125.jpg	web/level_125.jpg	thumb/level_125.jpg	Baby	baby	Normal	345	49	200	23	14	60	30.0	49.5	1.95	7.5	14.7	14	3	2	Có	30	
+126	full/level_126.jpg	cover/level_126.jpg	web/level_126.jpg	thumb/level_126.jpg	Woodshop	woodshop	Normal	345	48	200	23	1	59	29.5	38.5	1.84	8.0	15.8	16	6	3	Có	37	
+127	full/level_127.jpg	cover/level_127.jpg	web/level_127.jpg	thumb/level_127.jpg	Bazaar	bazaar	Normal	345	49	200	23	10	69	34.5	35.0	1.51	8.7	15.0	14	5	3	Có	36	
+128	full/level_128.jpg	cover/level_128.jpg	web/level_128.jpg	thumb/level_128.jpg	Sewing	sewing	Normal	345	48	200	23	11	64	32.0	47.5	1.8	8.0	15.1	14	5	2	Có	37	
+129	full/level_129.jpg	cover/level_129.jpg	web/level_129.jpg	thumb/level_129.jpg	Dino Museum	dino_museum	Super Hard	345	49	200	23	5	65	32.5	31.5	1.45	9.8	14.8	12	4	2	Có	38	
+130	full/level_130.jpg	cover/level_130.jpg	web/level_130.jpg	thumb/level_130.jpg	Sports	sports	Normal	345	49	200	23	3	48	24.0	46.5	1.96	6.9	14.6	10	3	1	Có	26	
+131	full/level_131.jpg	cover/level_131.jpg	web/level_131.jpg	thumb/level_131.jpg	Geology	geology	Normal	345	52	200	22	2	47	23.5	50.5	1.85	8.6	14.7	13	6	2	Có	42	
+132	full/level_132.jpg	cover/level_132.jpg	web/level_132.jpg	thumb/level_132.jpg	Train Station	train_station_2	Normal	345	48	200	23	3	55	27.5	46.5	1.79	7.9	15.5	14	7	2	Có	41	
+133	full/level_133.jpg	cover/level_133.jpg	web/level_133.jpg	thumb/level_133.jpg	Groceries	groceries	Normal	345	48	200	23	6	66	33.0	37.0	1.62	8.2	14.6	13	5	2	Có	33	
+134	full/level_134.jpg	cover/level_134.jpg	web/level_134.jpg	thumb/level_134.jpg	Pantry	pantry	Hard	345	46	200	23	3	60	30.0	44.0	1.74	7.5	15.5	11	7	2	Có	38	
+135	full/level_135.jpg	cover/level_135.jpg	web/level_135.jpg	thumb/level_135.jpg	Fast Food	fast_food	Normal	345	49	200	23	2	51	25.5	48.5	1.82	7.9	15.2	21	8	2	Có	43	
+136	full/level_136.jpg	cover/level_136.jpg	web/level_136.jpg	thumb/level_136.jpg	Fruit and Vegetables	fruit_veg	Normal	345	49	200	23	3	53	26.5	41.0	1.73	8.8	15.4	16	4	2	Có	37	
+137	full/level_137.jpg	cover/level_137.jpg	web/level_137.jpg	thumb/level_137.jpg	Wild West	wild_west	Normal	345	57	200	23	5	45	22.5	49.0	2.01	7.4	16.1	12	4	2	Có	34	
+138	full/level_138.jpg	cover/level_138.jpg	web/level_138.jpg	thumb/level_138.jpg	Spa	spa_2	Normal	345	52	200	23	0	50	25.0	54.5	2.02	7.9	15.4	13	5	2	Có	39	
+139	full/level_139.jpg	cover/level_139.jpg	web/level_139.jpg	thumb/level_139.jpg	Accessories	accessories	Super Hard	345	49	200	23	0	50	25.0	50.5	1.97	8.6	15.1	21	11	4	Có	54	
+140	full/level_140.jpg	cover/level_140.jpg	web/level_140.jpg	thumb/level_140.jpg	Music	music	Normal	345	50	200	23	12	56	28.0	44.5	1.9	7.9	15.7	19	10	3	Có	47	
+141	full/level_141.jpg	cover/level_141.jpg	web/level_141.jpg	thumb/level_141.jpg	Repair Shop	repair_shop	Normal	345	48	200	23	1	68	34.0	32.5	1.56	7.9	15.4	7	2	1	Có	26	
+142	full/level_142.jpg	cover/level_142.jpg	web/level_142.jpg	thumb/level_142.jpg	Bags	bags	Normal	345	48	200	23	1	47	23.5	54.0	2.1	7.4	15.3	15	8	3	Có	43	
+143	full/level_143.jpg	cover/level_143.jpg	web/level_143.jpg	thumb/level_143.jpg	Yoga	yoga	Normal	345	52	200	23	0	53	26.5	34.5	1.63	9.3	15.3	15	6	2	Có	41	
+144	full/level_144.jpg	cover/level_144.jpg	web/level_144.jpg	thumb/level_144.jpg	Construction	construction	Hard	345	50	200	23	6	40	20.0	56.0	2.56	7.5	15.7	22	10	2	Có	49	
+145	full/level_145.jpg	cover/level_145.jpg	web/level_145.jpg	thumb/level_145.jpg	Cleaning	cleaning	Normal	345	48	200	23	9	44	22.0	46.5	1.84	8.2	15.3	13	6	2	Có	40	
+146	full/level_146.jpg	cover/level_146.jpg	web/level_146.jpg	thumb/level_146.jpg	Office	office_2	Normal	345	56	200	23	1	43	21.5	58.0	2.07	8.6	15.7	22	8	2	Có	50	
+147	full/level_147.jpg	cover/level_147.jpg	web/level_147.jpg	thumb/level_147.jpg	Airport	airport	Normal	345	52	200	23	0	48	24.0	58.0	2.14	8.4	15.2	21	14	3	Có	62	
+148	full/level_148.jpg	cover/level_148.jpg	web/level_148.jpg	thumb/level_148.jpg	Toys	toys	Normal	345	52	200	23	2	56	28.0	44.0	2.06	9.0	15.3	25	9	3	Có	50	
+149	full/level_149.jpg	cover/level_149.jpg	web/level_149.jpg	thumb/level_149.jpg	Candy Shop	candy_shop	Super Hard	345	47	200	23	1	52	26.0	46.0	1.88	7.5	15.6	16	6	3	Có	37	
+150	full/level_150.jpg	cover/level_150.jpg	web/level_150.jpg	thumb/level_150.jpg	Tableware	tableware	Normal	345	47	200	23	2	53	26.5	41.0	1.71	8.0	15.1	12	2	2	Có	28	
+151	full/level_151.jpg	cover/level_151.jpg	web/level_151.jpg	thumb/level_151.jpg	Tea Garden	tea_garden	Normal	345	55	200	23	0	55	27.5	39.0	1.64	9.2	15.6	11	4	2	Có	39	
+152	full/level_152.jpg	cover/level_152.jpg	web/level_152.jpg	thumb/level_152.jpg	Cafe	cafe	Normal	345	48	200	23	0	52	26.0	54.0	2.16	7.1	14.7	13	4	1	Có	32	
+153	full/level_153.jpg	cover/level_153.jpg	web/level_153.jpg	thumb/level_153.jpg	Castle	castle	Normal	345	47	200	16	9	54	27.0	45.0	1.75	6.4	11.3	13	7	3	Có	26	
+154	full/level_154.jpg	cover/level_154.jpg	web/level_154.jpg	thumb/level_154.jpg	Teen Room	teen_room	Hard	345	52	200	23	3	50	25.0	52.0	2.36	7.7	15.7	18	8	3	Có	44	
+155	full/level_155.jpg	cover/level_155.jpg	web/level_155.jpg	thumb/level_155.jpg	Beach	beach	Normal	345	53	200	23	9	45	22.5	54.0	2.05	8.4	15.1	18	8	3	Có	47	
+156	full/level_156.jpg	cover/level_156.jpg	web/level_156.jpg	thumb/level_156.jpg	Robotics	robotics	Normal	345	51	200	23	0	51	25.5	49.5	1.89	8.3	15.3	16	6	1	Có	41	
+157	full/level_157.jpg	cover/level_157.jpg	web/level_157.jpg	thumb/level_157.jpg	Climbing	climbing	Normal	345	55	200	23	3	49	24.5	52.5	2.19	8.2	16.3	21	9	2	Có	50	
+158	full/level_158.jpg	cover/level_158.jpg	web/level_158.jpg	thumb/level_158.jpg	Submarine	submarine	Normal	345	52	200	23	1	47	23.5	55.0	2.09	8.6	15.7	19	7	3	Có	47	
+159	full/level_159.jpg	cover/level_159.jpg	web/level_159.jpg	thumb/level_159.jpg	Bee Farm	bee_farm	Super Hard	345	51	200	23	6	40	20.0	54.5	2.01	8.2	14.9	19	8	3	Có	46	
+160	full/level_160.jpg	cover/level_160.jpg	web/level_160.jpg	thumb/level_160.jpg	Game Hall	game_hall	Normal	345	48	200	23	1	43	21.5	50.5	1.96	8.1	15.7	17	4	1	Có	37	
+161	full/level_161.jpg	cover/level_161.jpg	web/level_161.jpg	thumb/level_161.jpg	Wedding	wedding	Normal	345	50	200	23	0	40	20.0	57.0	2.15	7.9	15.8	18	8	2	Có	47	
+162	full/level_162.jpg	cover/level_162.jpg	web/level_162.jpg	thumb/level_162.jpg	Farm	farm	Normal	345	52	200	23	3	39	19.5	55.0	2.1	9.3	15.6	22	5	2	Có	46	
+163	full/level_163.jpg	cover/level_163.jpg	web/level_163.jpg	thumb/level_163.jpg	Easter	easter	Normal	345	51	200	23	3	39	19.5	56.5	1.86	8.6	15.3	24	11	3	Có	55	
+164	full/level_164.jpg	cover/level_164.jpg	web/level_164.jpg	thumb/level_164.jpg	Mine	mine	Hard	345	50	200	23	1	39	19.5	54.5	2.66	7.8	15.8	23	11	3	Có	52	
+165	full/level_165.jpg	cover/level_165.jpg	web/level_165.jpg	thumb/level_165.jpg	Police Station	police_station	Normal	345	52	200	23	3	47	23.5	57.5	2.01	9.0	15.4	21	11	3	Có	58	
+166	full/level_166.jpg	cover/level_166.jpg	web/level_166.jpg	thumb/level_166.jpg	Camping	camping	Normal	345	52	200	23	3	41	20.5	50.5	2.12	7.5	15.3	13	5	2	Có	36	
+167	full/level_167.jpg	cover/level_167.jpg	web/level_167.jpg	thumb/level_167.jpg	Bank	bank_2	Normal	345	50	200	23	3	51	25.5	56.0	2.41	7.5	16.9	16	9	4	Có	49	
+168	full/level_168.jpg	cover/level_168.jpg	web/level_168.jpg	thumb/level_168.jpg	Kitchen	kitchen_3	Normal	345	52	200	23	11	43	21.5	51.0	2.09	7.9	16.3	14	8	2	Có	46	
+169	full/level_169.jpg	cover/level_169.jpg	web/level_169.jpg	thumb/level_169.jpg	Attic	attic_2	Super Hard	345	54	200	23	3	47	23.5	53.5	2.17	9.3	15.7	23	15	3	Có	67	
+170	full/level_170.jpg	cover/level_170.jpg	web/level_170.jpg	thumb/level_170.jpg	Dollhouse	dollhouse	Normal	345	50	200	23	0	45	22.5	55.0	2.22	7.3	15.8	19	7	2	Có	41	
+171	full/level_171.jpg	cover/level_171.jpg	web/level_171.jpg	thumb/level_171.jpg	Pets	pets	Normal	345	54	200	23	11	45	22.5	57.5	2.53	8.9	15.6	22	11	2	Có	57	
+172	full/level_172.jpg	cover/level_172.jpg	web/level_172.jpg	thumb/level_172.jpg	Archaeology	archaeology	Normal	345	55	200	23	6	45	22.5	51.0	2.19	8.9	14.6	22	13	5	Không	58	
+173	full/level_173.jpg	cover/level_173.jpg	web/level_173.jpg	thumb/level_173.jpg	Halloween	halloween	Normal	345	53	200	23	3	41	20.5	51.5	2.18	7.9	15.4	16	7	3	Có	43	
+174	full/level_174.jpg	cover/level_174.jpg	web/level_174.jpg	thumb/level_174.jpg	Circus	circus	Hard	345	50	200	23	1	49	24.5	50.5	2.21	7.9	16.1	19	12	4	Có	54	
+175	full/level_175.jpg	cover/level_175.jpg	web/level_175.jpg	thumb/level_175.jpg	Laundry	laundry	Normal	345	49	200	23	7	47	23.5	58.5	2.39	7.0	15.6	16	10	3	Có	47	
+176	full/level_176.jpg	cover/level_176.jpg	web/level_176.jpg	thumb/level_176.jpg	Winter Lodge	winter_lodge	Normal	345	51	200	23	2	47	23.5	57.0	2.6	6.1	15.5	15	7	2	Có	36	
+177	full/level_177.jpg	cover/level_177.jpg	web/level_177.jpg	thumb/level_177.jpg	Collector	collector	Normal	345	57	200	23	0	43	21.5	51.0	2.07	8.8	16.1	12	6	3	Có	45	
+178	full/level_178.jpg	cover/level_178.jpg	web/level_178.jpg	thumb/level_178.jpg	Lighthouse	lighthouse	Normal	345	54	200	23	1	39	19.5	52.5	2.15	8.4	16.1	21	9	3	Có	51	
+179	full/level_179.jpg	cover/level_179.jpg	web/level_179.jpg	thumb/level_179.jpg	Photo Studio	photo_studio_2	Super Hard	345	53	200	23	1	42	21.0	61.5	2.47	7.3	15.4	19	12	5	Không	53	
+180	full/level_180.jpg	cover/level_180.jpg	web/level_180.jpg	thumb/level_180.jpg	Classroom	classroom_2	Normal	345	46	200	23	0	47	23.5	47.5	2.28	7.4	15.8	19	11	2	Có	48	
+181	full/level_181.jpg	cover/level_181.jpg	web/level_181.jpg	thumb/level_181.jpg	Florist	florist	Normal	345	54	200	23	0	44	22.0	56.5	2.17	7.0	16.4	13	4	2	Có	35	
+182	full/level_182.jpg	cover/level_182.jpg	web/level_182.jpg	thumb/level_182.jpg	Entryway	entryway_2	Normal	345	56	200	23	1	36	18.0	58.0	2.4	8.3	16.3	25	16	4	Có	68	
+183	full/level_183.jpg	cover/level_183.jpg	web/level_183.jpg	thumb/level_183.jpg	Hotel	hotel	Normal	345	56	200	23	2	37	18.5	61.0	2.59	8.5	15.7	20	9	5	Không	53	
+184	full/level_184.jpg	cover/level_184.jpg	web/level_184.jpg	thumb/level_184.jpg	Christmas	christmas	Hard	345	50	200	23	3	40	20.0	60.5	2.81	6.4	15.5	22	13	2	Có	52	
+185	full/level_185.jpg	cover/level_185.jpg	web/level_185.jpg	thumb/level_185.jpg	Bedroom	bedroom_2	Normal	345	54	200	23	0	37	18.5	62.5	2.44	6.8	16.4	18	8	3	Có	44	
+186	full/level_186.jpg	cover/level_186.jpg	web/level_186.jpg	thumb/level_186.jpg	Sushi Bar	sushi_bar_2	Normal	345	55	200	23	0	45	22.5	61.5	2.29	8.8	16.0	24	11	2	Có	59	
+187	full/level_187.jpg	cover/level_187.jpg	web/level_187.jpg	thumb/level_187.jpg	Fire Station	fire_station	Normal	345	54	200	23	0	44	22.0	58.0	2.33	8.4	15.5	16	4	1	Có	40	
+188	full/level_188.jpg	cover/level_188.jpg	web/level_188.jpg	thumb/level_188.jpg	Living Room	living_room_2	Normal	345	55	200	23	0	36	18.0	61.5	2.62	6.8	16.7	16	6	2	Có	40	
+189	full/level_189.jpg	cover/level_189.jpg	web/level_189.jpg	thumb/level_189.jpg	Golf Club	golf_club	Super Hard	345	53	200	23	0	37	18.5	55.5	2.27	7.9	15.5	22	10	3	Có	50	
+190	full/level_190.jpg	cover/level_190.jpg	web/level_190.jpg	thumb/level_190.jpg	Post Office	post_office	Normal	345	54	200	23	0	39	19.5	62.0	2.84	7.4	16.5	21	3	1	Có	36	
+191	full/level_191.jpg	cover/level_191.jpg	web/level_191.jpg	thumb/level_191.jpg	Garden	garden	Normal	345	57	200	23	1	33	16.5	62.0	2.39	8.2	16.4	21	12	3	Có	59	
+192	full/level_192.jpg	cover/level_192.jpg	web/level_192.jpg	thumb/level_192.jpg	Clothes	clothes	Normal	345	47	200	23	1	38	19.0	62.5	2.94	6.9	15.3	21	8	2	Có	43	
+193	full/level_193.jpg	cover/level_193.jpg	web/level_193.jpg	thumb/level_193.jpg	Garage	garage	Normal	345	52	200	23	1	32	16.0	62.0	2.45	6.9	15.3	17	7	2	Có	41	
+194	full/level_194.jpg	cover/level_194.jpg	web/level_194.jpg	thumb/level_194.jpg	Carnival	carnival	Hard	345	50	200	23	0	44	22.0	63.5	3.16	7.0	15.3	18	12	3	Có	52	
+195	full/level_195.jpg	cover/level_195.jpg	web/level_195.jpg	thumb/level_195.jpg	Arcade	arcade	Normal	345	49	200	23	0	46	23.0	49.0	1.89	7.7	15.0	16	10	3	Có	46	
+196	full/level_196.jpg	cover/level_196.jpg	web/level_196.jpg	thumb/level_196.jpg	Balcony	balcony_2	Normal	345	52	200	23	0	39	19.5	53.5	2.27	7.8	15.8	17	7	2	Có	43	
+197	full/level_197.jpg	cover/level_197.jpg	web/level_197.jpg	thumb/level_197.jpg	Basement	basement_2	Normal	345	55	200	23	0	42	21.0	61.0	2.63	8.3	15.8	21	9	2	Có	52	
+198	full/level_198.jpg	cover/level_198.jpg	web/level_198.jpg	thumb/level_198.jpg	Bowling	bowling	Normal	345	49	200	23	0	45	22.5	51.0	2.07	7.7	14.8	20	8	2	Có	42	
+199	full/level_199.jpg	cover/level_199.jpg	web/level_199.jpg	thumb/level_199.jpg	Fishing	fishing	Super Hard	345	58	200	23	0	36	18.0	62.0	2.68	8.4	16.9	24	8	3	Có	52	
+200	full/level_200.jpg	cover/level_200.jpg	web/level_200.jpg	thumb/level_200.jpg	Bike Shop	bike_shop	Normal	345	56	200	23	0	32	16.0	58.5	2.81	8.1	16.7	34	11	2	Có	56	Hỏi đánh giá · level đóng gói cuối, sau đó lặp 10–200 (League level)
