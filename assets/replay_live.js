@@ -160,7 +160,7 @@ $("rl-ov").onchange=()=>draw(); $("rl-view").onchange=()=>{ layout(); wantCam(tr
 document.addEventListener("keydown",e=>{ if(!isOn()) return; if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&e.target.type!=="range") return;
   if(e.code==="Space"){ e.preventDefault(); playing?stop():play(); } else if(e.code==="ArrowRight"){ stop(); if(P<S){ commit(); cam=camGoal; side(); draw(); } } else if(e.code==="ArrowLeft"){ stop(); seek(P-1); } });
 // #ml3, #ml3s120 (tới lượt), #ml3s120p0.5 (giữa lượt, để chụp kiểm tra), thêm o = tô màu, f = cả phòng
-function start(){ if(started) return; started=true; const hm=location.hash.match(/^#m?l(\d+)(?:s(\d+))?(?:p([\d.]+))?(o)?(f)?$/)||[];
+function start(){ if(started) return; started=true; const hm=location.hash.match(/^#[mb]?l(\d+)(?:s(\d+))?(?:p([\d.]+))?(o)?(f)?$/)||[];
   if(hm[4]) $("rl-ov").checked=true; if(hm[5]) $("rl-view").value="full";
   load(hm[1]?+hm[1]:(window.RP_CUR||3)).then(()=>{ if(hm[2]) seek(+hm[2]); if(hm[3]){ phi=+hm[3]; draw(); } }); }
 document.addEventListener("rp-tab",e=>{ if(e.detail!=="b") { stop(); return; } if(!started) start(); else { if(window.RP_CUR && window.RP_CUR!==N) load(window.RP_CUR); else history.replaceState(null,"","#ml"+N); } });
