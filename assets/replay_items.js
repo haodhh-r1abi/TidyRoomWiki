@@ -50,7 +50,7 @@ function itemAt(x,y){ for(let i=L.items.length-1;i>=0;i--){ if(!alive[i]) contin
 // ---------- danh sách ----------
 function tile(it,box){ const c=document.createElement("canvas"); const sc=Math.min(box/it[3],box/it[4],1.6); const w=Math.max(1,Math.round(it[3]*sc)), h=Math.max(1,Math.round(it[4]*sc));
   c.width=w*2; c.height=h*2; c.style.width=w+"px"; c.style.height=h+"px"; c.getContext("2d").drawImage(AT,it[5],it[6],it[3],it[4],0,0,c.width,c.height); return c; }
-function build(){ const O=L.orders, items=L.items, el=$("rb-lists");
+function build(){ const O=L.orders, items=L.items, elB=$("rb-boxes"), elI=$("rb-items");
   byBox={}; items.forEach((it,i)=>{ const o=L.im?L.im[i][0]:-1; (byBox[o]=byBox[o]||[]).push(i); });
   assign={}; doneAt={}; stepOf={};
   for(let k=1;k<L.steps.length;k++) stepOf[L.steps[k][0]]=k;
@@ -59,15 +59,15 @@ function build(){ const O=L.orders, items=L.items, el=$("rb-lists");
   const byT={}; items.forEach((it,i)=>{ (byT[it[0]]=byT[it[0]]||[]).push(i); });
   const firstO={}; O.forEach((o,k)=>{ if(!(o[0] in firstO)) firstO[o[0]]=k; });
   const types=Object.keys(byT).map(Number).sort((a,b)=>((firstO[a]??999)-(firstO[b]??999))||a-b);
-  el.innerHTML=`<h3 class="rpl-h">Box (đơn hàng) — ${O.length} box</h3><div class="rpl-note">Theo thứ tự trong file level. Xanh = đã xong · viền xanh dương = đang ở giỏ A / B · mờ = chờ (theo lượt đang xem). Rê chuột để sáng các món của box, bấm để ghim.</div><div class="rpl-boxes"></div>`+
-    `<h3 class="rpl-h">Món trong level — ${items.length} món · ${types.length} topic</h3><div class="rpl-note">Nhóm theo topic (theo box gọi đầu tiên), trong nhóm theo thứ tự lớp (dưới → trên), số nhỏ = index món. Viền xanh lá = lấy được ngay · không viền = bị che · viền cam = trong khay · mờ ✓ = đã vào box.</div><div class="rpl-types"></div>`;
-  const bx=el.querySelector(".rpl-boxes"); boxEls=[];
+  elB.innerHTML=`<h3 class="rpl-h">Box (đơn hàng) — ${O.length} box</h3><div class="rpl-note">Theo thứ tự trong file level. Xanh = đã xong · viền xanh dương = đang ở giỏ A / B · mờ = chờ (theo lượt đang xem). Rê chuột: sáng các món của box. Bấm: ghim.</div><div class="rpl-boxes"></div>`;
+  elI.innerHTML=`<h3 class="rpl-h">Món trong level — ${items.length} món · ${types.length} topic</h3><div class="rpl-note">Nhóm theo topic (theo box gọi đầu tiên), trong nhóm theo thứ tự lớp (dưới → trên), số nhỏ = index món. Viền xanh lá = lấy được ngay · không viền = bị che · viền cam = trong khay · mờ ✓ = đã vào box.</div><div class="rpl-types"></div>`;
+  const bx=elB.querySelector(".rpl-boxes"); boxEls=[];
   O.forEach((o,k)=>{ const d=document.createElement("div"); d.className="rpl-box"; const ri=L.rep[o[0]]; if(ri!=null) d.appendChild(tile(items[ri],34));
     const s=document.createElement("div"); s.innerHTML=`<b>#${k+1}</b> ${esc(nm(o[0]))}<br><span class="c"></span>`; d.appendChild(s);
     d.onmouseenter=()=>setHov({kind:"box",k,items:byBox[k]||[],color:C_BOX}); d.onmouseleave=()=>setHov(null);
     d.onclick=()=>{ const its=byBox[k]||[]; const all=its.every(i=>pinned.has(i)); its.forEach(i=>all?pinned.delete(i):pinned.add(i)); draw(); update(); };
     bx.appendChild(d); boxEls.push({d,c:s.querySelector(".c"),n:o[1]}); });
-  const tw=el.querySelector(".rpl-types"); itEls=new Array(items.length);
+  const tw=elI.querySelector(".rpl-types"); itEls=new Array(items.length);
   types.forEach(t=>{ const gdiv=document.createElement("div"); gdiv.className="rpl-type"; gdiv.dataset.name=nm(t).toLowerCase();
     const ords=O.map((o,k)=>o[0]===t?`#${k+1}×${o[1]}`:null).filter(Boolean);
     gdiv.innerHTML=`<div class="h"><b>${esc(nm(t))}</b> <span>loại ${t} · ${byT[t].length} món · box ${ords.join(", ")}</span></div><div class="g"></div>`;
@@ -85,7 +85,7 @@ function update(){ if(!L||!alive) return; const st=L.steps[P][3], act={}; [0,1].
   const hs=new Set(hov?hov.items:[]), q=$("rb-st").value;
   for(let i=0;i<itEls.length;i++){ const st2=itemState(i); let c="rpl-it "+st2; if(pinned.has(i)) c+=" pin"; if(hs.has(i)) c+=hov.kind==="box"?" hlb":" hl"; if(q && st2!==q) c+=" off";
     if(itEls[i].className!==c) itEls[i].className=c; }
-  document.querySelectorAll("#rb-lists .rpl-type").forEach(gd=>{ const vis=[...gd.querySelectorAll(".rpl-it")].some(x=>!x.classList.contains("off"));
+  document.querySelectorAll("#rb-items .rpl-type").forEach(gd=>{ const vis=[...gd.querySelectorAll(".rpl-it")].some(x=>!x.classList.contains("off"));
     const qn=$("rb-q").value.trim().toLowerCase(); gd.classList.toggle("off", !vis || (qn && !gd.dataset.name.includes(qn))); }); }
 function filter(){ update(); }
 function setHov(h){ hov=h; draw(); update(); info(); }

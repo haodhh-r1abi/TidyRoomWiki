@@ -48,17 +48,19 @@
 .rb-bar input[type=search],.rb-bar select{font:inherit;font-size:13.5px;padding:3px 6px;border:1px solid var(--line);border-radius:6px}.rb-bar input[type=search]{width:120px}
 .rb-bar button{font:inherit;font-size:14px;min-width:34px;padding:4px 9px;border:1px solid var(--line);border-radius:8px;background:#f4f6fb;cursor:pointer}
 .rb-step input{width:220px;vertical-align:middle}.rb-step b{color:var(--brand);min-width:56px;display:inline-block}
-.rb-wrap{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:16px;align-items:start;margin-top:10px}
+.rb-wrap{display:grid;grid-template-columns:minmax(0,440px) minmax(230px,300px) minmax(260px,1fr);gap:14px;align-items:start;margin-top:10px}
+.rb-col{position:sticky;top:118px;max-height:calc(100vh - 130px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.rb-col .rpl-h{position:sticky;top:-8px;background:var(--panel);margin:-8px -10px 4px;padding:8px 10px 4px;z-index:1}
 .rb-stage{position:sticky;top:118px}.rb-cvbox{position:relative}.rb-cvbox canvas{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);background:#eee;cursor:crosshair}
 .rb-info{margin-top:8px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.5;min-height:92px;max-height:30vh;overflow:auto}
 .rb-info b{color:var(--brand)}.rb-info .k{color:#b26a00}.rb-info code{font-size:12px}
 .rpl-h{font-size:17px;color:var(--brand);margin:4px 0 4px}.rpl-note{font-size:12.5px;color:var(--muted);margin-bottom:8px}
-.rpl-boxes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;margin-bottom:14px}
+.rpl-boxes{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:6px}
 .rpl-box{display:flex;gap:6px;align-items:center;border:2px solid #dfe3ec;border-radius:9px;padding:4px 6px;font-size:12.5px;line-height:1.3;background:#fff;cursor:pointer}
 .rpl-box canvas{flex:none}.rpl-box .c{color:var(--muted)}.rpl-box.done{background:#e3f6ea;border-color:#8fd3a8}.rpl-box.done .c{color:#2a9d6f}
 .rpl-box.act{border-color:var(--brand2);background:#eef3ff}.rpl-box.act .c{color:var(--brand);font-weight:700}.rpl-box.wait{opacity:.8}
 .rpl-box.hl{box-shadow:0 0 0 3px #ffd21f}.rpl-box.pin{box-shadow:0 0 0 3px #b36bff}
-.rpl-type{border:1px solid var(--line);border-radius:10px;padding:6px 8px;margin-bottom:8px;background:var(--panel)}
+.rpl-type{border:1px solid var(--line);border-radius:10px;padding:6px 8px;margin-bottom:8px;background:#fff}
 .rpl-type .h{font-size:13.5px;margin-bottom:4px}.rpl-type .h span{color:var(--muted);font-size:12.5px}.rpl-type .g{display:flex;flex-wrap:wrap;gap:4px}
 .rpl-it{position:relative;display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border:2px solid transparent;border-radius:8px;background:#f6f8fd;cursor:pointer}
 .rpl-it i{position:absolute;right:2px;bottom:0;font-style:normal;font-size:9.5px;color:#6b7280}.rpl-it.free{border-color:#2a9d6f;background:#eafaf0}
@@ -66,7 +68,8 @@
 .rpl-it.gone::after{content:'✓';position:absolute;left:3px;top:0;color:#2a9d6f;font-weight:800;font-size:13px}
 .rpl-it.hl{box-shadow:0 0 0 3px #35e0ff;opacity:1}.rpl-it.hlb{box-shadow:0 0 0 3px #ffd21f;opacity:1}.rpl-it.pin{box-shadow:0 0 0 3px #b36bff;opacity:1}
 .rpl-it.off,.rpl-type.off{display:none}
-@media (max-width:1100px){.rb-wrap{grid-template-columns:minmax(0,1fr)}.rb-stage{position:static}.rb-bar{position:static}}
+@media (max-width:1250px){.rb-wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rb-stage{grid-column:1/-1;position:static}.rb-col{position:static;max-height:70vh}.rb-bar{position:static}}
+@media (max-width:760px){.rb-wrap{grid-template-columns:minmax(0,1fr)}}
 </style><script src="../assets/replay_items.js" defer></script>
 </head>
 <body>
@@ -161,7 +164,8 @@ Bấm để ghim (viền tím) khi muốn so nhiều món. Kéo thanh «Lượt�
  <div class="rb-wrap">
   <div class="rb-stage"><div class="rb-cvbox"><canvas id="rb-cv"></canvas><div class="rl-load" id="rb-load">Đang tải…</div></div>
    <div class="rb-info" id="rb-info"><span class="muted">Rê chuột vào box hoặc món để xem chi tiết.</span></div></div>
-  <div class="rb-lists" id="rb-lists"></div>
+  <div class="rb-col" id="rb-boxes"></div>
+  <div class="rb-col" id="rb-items"></div>
  </div>
 </div></div><h2 id="gợi-ý-level-để-xem">Gợi ý level để xem</h2>
 <div class="tw"><table class="wt ap"><thead><tr><th>Muốn xem</th><th>Level</th></tr></thead><tbody><tr><td>Làm quen</td><td>1 (26 món), 2 (80 món), 3 (209 món — bước nhảy lớn)</td></tr><tr><td>Level khó nhất theo ước lượng</td><td>19 (Super Hard), 13, 79, 73, 182</td></tr><tr><td>Mô phỏng làm đầy khay 5 ô</td><td>4, 42, 172, 179, 183</td></tr><tr><td>Đợt 2 chồng đồ dày</td><td>176–200 (chỉ ~20% món lấy được lúc đầu)</td></tr><tr><td>Dễ nhất</td><td>5, 10, 65, 103</td></tr></tbody></table></div>
