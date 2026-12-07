@@ -29,8 +29,8 @@ async function load(n){
   if(isOn()) history.replaceState(null,"","#ml"+n);
   try{
     if(!hudReady) hudReady=Promise.all(HUDN.map(k=>loadImg(`${root}assets/replay/hud/${k}.png`).then(i=>HUD[k]=i)));
-    if(!(window.RP&&window.RP[n])) await loadScript(`${root}data/replay/l${pad(n)}.js`);
-    const [bg,at]=await Promise.all([loadImg(`${root}assets/replay/l${pad(n)}_bg.jpg`),loadImg(`${root}assets/replay/l${pad(n)}_atlas.webp`),hudReady]);
+    if(!(window.RP&&window.RP[n])) await loadScript(`${root}data/replay/l${pad(n)}.js?v=${window.RP_VER||""}`);
+    const [bg,at]=await Promise.all([loadImg(`${root}assets/replay/l${pad(n)}_bg.jpg?v=${window.RP_VER||""}`),loadImg(`${root}assets/replay/l${pad(n)}_atlas.webp?v=${window.RP_VER||""}`),hudReady]);
     if(loadingN!==n) return;
     L=window.RP[n]; N=n; BG=bg; AT=at; S=L.steps.length-1; layout();
     $("rl-seek").max=S; seek(0); $("rl-load").hidden=true; }

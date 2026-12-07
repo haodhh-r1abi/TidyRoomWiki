@@ -19,8 +19,8 @@ function loadImg(src){ return new Promise((ok,ko)=>{ const i=new Image(); i.onlo
 async function load(n){
   n=Math.max(1,Math.min(200,+n||1)); stop(); loadingN=n; $("rp-load").hidden=false; $("rp-n").value=n; window.RP_CUR=n; if(isOn()) history.replaceState(null,"","#l"+n);
   try{
-    if(!(window.RP&&window.RP[n])) await loadScript(`${root}data/replay/l${pad(n)}.js`);
-    const [bg,at]=await Promise.all([loadImg(`${root}assets/replay/l${pad(n)}_bg.jpg`),loadImg(`${root}assets/replay/l${pad(n)}_atlas.webp`)]);
+    if(!(window.RP&&window.RP[n])) await loadScript(`${root}data/replay/l${pad(n)}.js?v=${window.RP_VER||""}`);
+    const [bg,at]=await Promise.all([loadImg(`${root}assets/replay/l${pad(n)}_bg.jpg?v=${window.RP_VER||""}`),loadImg(`${root}assets/replay/l${pad(n)}_atlas.webp?v=${window.RP_VER||""}`)]);
     if(loadingN!==n) return;
     L=window.RP[n]; N=n; BG=bg; AT=at; S=L.steps.length-1; cv.width=L.W; cv.height=L.H;
     $("rp-seek").max=S; seek(0); $("rp-load").hidden=true; renderNext(); }
