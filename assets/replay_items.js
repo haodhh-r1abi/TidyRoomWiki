@@ -1,3 +1,85 @@
+window.RBEXPORT=(function(){
+// Xuất dữ liệu một level (CSV / JSON / XML) từ dữ liệu replay đã tải: L = window.RP[n], P = lượt đang xem, sel = trường được chọn.
+const SPEC=[
+ ["level","Thông tin level",[["title","Phòng",["title"]],["background","Ảnh nền",["background"]],["background_size","Kích thước nền",["background_size"]],
+   ["difficulty","Độ khó",["difficulty"]],["time_limit","Thời gian",["time_limit"]],["counts","Số box / món / topic",["counts"]],
+   ["simulation","Mô phỏng (lượt, kẹt, khay)",["simulation"]],["view_step","Lượt đang xem",["view_step"]],["notes","Ghi chú hệ toạ độ / nguồn",["coordinates","source"]]]],
+ ["box","Box",[["topic","Topic",["type","topic"]],["count","Số cần",["count"]],["call_no","Lần gọi topic",["call_no"]],["gap","Cách lần gọi trước",["gap_from_previous"]],
+   ["steps","Lượt nhận / xong",["assign_step","done_step"]],["items","Danh sách món",["items"]]]],
+ ["item","Món",[["id","Id sprite",["id"]],["topic","Topic",["type","topic"]],["xy","X / Y",["x","y"]],["scale","ScaleX / ScaleY",["scale_x","scale_y"]],["angle","Góc",["angle"]],
+   ["bbox","Khung W×H",["bbox_w","bbox_h"]],["area","Diện tích",["area"]],["layer","Lớp",["layer","layer_norm"]],["box","Thuộc box",["box"]],
+   ["free","Lấy được lúc đầu",["free_at_start"]],["cover","% bị phủ",["cover_pct_start"]],["depth","Độ sâu",["depth"]],["covered_by","Bị món nào đè",["covered_by"]],
+   ["sim","Lượt lấy + đích",["sim_step","sim_dest"]],["state","Trạng thái ở lượt đang xem",["state_at_view"]]]],
+ ["topic","Topic (tổng hợp)",[["items","Số món",["items"]],["boxes","Box gọi topic",["boxes"]]]]];
+function allSel(){ const o={}; SPEC.forEach(([g,,fs])=>o[g]=fs.map(f=>f[0])); return o; }
+function trayAt(L,p){ let tr=[]; for(let k=1;k<=p;k++){ const s=L.steps[k]; if(s[1]<0) tr.push(s[0]);
+    const tg={}, hv={}; s[4].forEach(t=>tg[t]=(tg[t]||0)+1); tr.forEach(i=>{ const t=L.items[i][0]; hv[t]=(hv[t]||0)+1; });
+    const ex={}; for(const t in hv) ex[t]=hv[t]-(tg[t]||0); tr=tr.filter(i=>{ const t=L.items[i][0]; if(ex[t]>0){ ex[t]--; return false; } return true; }); }
+  return new Set(tr); }
+function stateAt(L,p){ const n=L.items.length, alive=new Uint8Array(n).fill(1), free=new Uint8Array(n); L.free0.forEach(i=>free[i]=1);
+  for(let k=1;k<=p;k++){ const s=L.steps[k]; alive[s[0]]=0; s[2].forEach(i=>free[i]=1); } const tr=trayAt(L,p);
+  return i=>alive[i]?(free[i]?"free":"covered"):(tr.has(i)?"tray":"in_box"); }
+function build(L,P){
+  const nm=t=>L.names[t]||String(t), N=L.items.length, S=L.steps.length-1, st=stateAt(L,P);
+  const stepOf={}, destOf={}; for(let k=1;k<=S;k++){ stepOf[L.steps[k][0]]=k; destOf[L.steps[k][0]]=L.steps[k][1]; }
+  const assign={}, done={}; for(let k=0;k<=S;k++){ const s=L.steps[k][3], pv=k?L.steps[k-1][3]:null;
+    for(const o of [s[0],s[2]]) if(o>=0&&!(o in assign)) assign[o]=k;
+    if(pv) for(const o of [pv[0],pv[2]]) if(o>=0&&o!==s[0]&&o!==s[2]&&!(o in done)) done[o]=k; }
+  const byBox={}; for(let i=0;i<N;i++){ const o=L.im?L.im[i][0]:-1; (byBox[o]=byBox[o]||[]).push(i); }
+  const calls={}, last={};
+  const boxes=L.orders.map((o,k)=>{ const t=o[0]; calls[t]=(calls[t]||0)+1; const gap=(t in last)?k-last[t]:null; last[t]=k;
+    return {box:k+1,type:t,topic:nm(t),count:o[1],call_no:calls[t],gap_from_previous:gap,assign_step:assign[k]??null,done_step:done[k]??null,items:(byBox[k]||[])}; });
+  const items=L.items.map((it,i)=>{ const m=L.im?L.im[i]:null, r=L.raw?L.raw[i]:null;
+    return {index:i,id:r?r[0]:null,type:it[0],topic:nm(it[0]),x:m?m[3]:null,y:m?m[4]:null,scale_x:r?r[1]:null,scale_y:r?r[2]:null,angle:r?r[3]:null,
+      bbox_w:r?r[4]:null,bbox_h:r?r[5]:null,area:r?r[6]:null,layer:i,layer_norm:+(N>1?i/(N-1):0).toFixed(3),box:m?m[0]+1:null,
+      free_at_start:L.free0.includes(i),cover_pct_start:m?m[1]:null,depth:m?m[2]:null,
+      covered_by:m?m[5].map(([j,p,s])=>({index:j,cover_pct:p,share50:!!s})):[],
+      sim_step:stepOf[i]??null,sim_dest:destOf[i]==null?null:(destOf[i]<0?"tray":"basket_"+"AB"[destOf[i]]),state_at_view:st(i)}; });
+  const types={}; L.items.forEach((it,i)=>{ (types[it[0]]=types[it[0]]||[]).push(i); });
+  const topics=Object.keys(types).map(Number).map(t=>({type:t,topic:nm(t),items:types[t].length,boxes:boxes.filter(b=>b.type===t).map(b=>b.box)}));
+  const digs=[]; let trayMax=0; for(let k=1;k<=S;k++){ if(L.steps[k][1]<0) digs.push(k); trayMax=Math.max(trayMax,L.steps[k][4].length); }
+  return {game:"Tidy Room",build:"86",level:L.level,title:L.title,background:L.bg??null,background_size:L.bgsize??null,difficulty:L.difficulty,time_limit:L.time,
+    counts:{boxes:L.orders.length,items:N,topics:topics.length},simulation:{taps:S,stuck_digs:digs.length,dig_steps:digs,tray_max:trayMax},view_step:P,
+    coordinates:"px ảnh nền, gốc ở tâm ảnh nền, X sang phải, Y lên trên; layer 0 = vẽ đầu tiên / dưới cùng; bbox / area theo đa giác hit-test",
+    source:"assets/Levels/level_*.bytes (TRLV) + Resources/RoomItemShapes.json; mô phỏng tools/tr_levelsim.py (suy luận)",topics,boxes,items}; }
+function pick(o,sel){ const res={game:o.game,build:o.build,level:o.level}; const G={}; SPEC.forEach(([g,,fs])=>G[g]=fs);
+  const take=(src,dst,g)=>{ G[g].forEach(([k,,outs])=>{ if(sel[g]&&sel[g].includes(k)) outs.forEach(x=>dst[x]=src[x]); }); return dst; };
+  take(o,res,"level");
+  if(sel.box&&sel.box.length) res.boxes=o.boxes.map(b=>take(b,{box:b.box},"box"));
+  if(sel.item&&sel.item.length) res.items=o.items.map(it=>take(it,{index:it.index},"item"));
+  if(sel.topic&&sel.topic.length) res.topics=o.topics.map(t=>take(t,{type:t.type,topic:t.topic},"topic"));
+  return res; }
+const LISTS=["boxes","items","topics"];
+function csvCell(v){ if(v==null) return ""; if(Array.isArray(v)) v=v.join(" "); v=String(v); return /[",\r\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; }
+const covStr=c=>c.map(x=>`${x.index}:${x.cover_pct}${x.share50?"*":""}`).join(" ");
+function toCSV(o){ const out=[], row=a=>out.push(a.map(csvCell).join(","));
+  row(["# level"]); for(const k in o){ if(LISTS.includes(k)) continue; const v=o[k];
+    if(v&&typeof v==="object"&&!Array.isArray(v)) for(const kk in v) row([k+"."+kk,v[kk]]); else row([k,Array.isArray(v)?v.join("x"):v]); }
+  for(const k of LISTS){ if(!o[k]||!o[k].length) continue; out.push(""); row(["# "+k]); const h=Object.keys(o[k][0]); row(h);
+    o[k].forEach(r=>row(h.map(c=>c==="covered_by"?covStr(r[c]):r[c]))); }
+  return "\ufeff"+out.join("\r\n")+"\r\n"; }
+function xe(v){ return String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function attrs(o,skip){ return Object.keys(o).filter(k=>!skip.includes(k)&&o[k]!=null&&typeof o[k]!=="object"||Array.isArray(o[k])&&!skip.includes(k))
+  .map(k=>` ${k}="${xe(Array.isArray(o[k])?o[k].join(" "):o[k])}"`).join(""); }
+function toXML(o){ const out=['<?xml version="1.0" encoding="UTF-8"?>'];
+  const lv={}; for(const k in o) if(!LISTS.includes(k)&&!["coordinates","source"].includes(k)&&!(o[k]&&typeof o[k]==="object"&&!Array.isArray(o[k]))) lv[k]=Array.isArray(o[k])?o[k].join("x"):o[k];
+  out.push(`<level${attrs(lv,[])}>`);
+  for(const k of ["coordinates","source"]) if(o[k]!=null) out.push(`  <${k}>${xe(o[k])}</${k}>`);
+  for(const k in o) if(!LISTS.includes(k)&&o[k]&&typeof o[k]==="object"&&!Array.isArray(o[k])) out.push(`  <${k}${attrs(o[k],[])}/>`);
+  const tag={boxes:"box",items:"item",topics:"topic"};
+  for(const k of LISTS){ if(!o[k]) continue; out.push(`  <${k} count="${o[k].length}">`);
+    o[k].forEach(r=>{ const a=attrs(r,["covered_by"]); if(!(r.covered_by&&r.covered_by.length)){ out.push(`    <${tag[k]}${a}/>`); return; }
+      out.push(`    <${tag[k]}${a}>`); r.covered_by.forEach(c=>out.push(`      <covered_by index="${c.index}" cover_pct="${c.cover_pct}" share50="${c.share50}"/>`)); out.push(`    </${tag[k]}>`); });
+    out.push(`  </${k}>`); }
+  out.push("</level>"); return out.join("\n")+"\n"; }
+function download(name,mime,text){ const b=new Blob([text],{type:mime}), a=document.createElement("a"); a.href=URL.createObjectURL(b); a.download=name;
+  document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); },1000); }
+function save(L,P,fmt,sel){ const o=pick(build(L,P),sel||allSel()), base=`tidyroom_level_${String(L.level).padStart(3,"0")}`;
+  if(fmt==="json") download(base+".json","application/json;charset=utf-8",JSON.stringify(o,null,1));
+  else if(fmt==="xml") download(base+".xml","application/xml;charset=utf-8",toXML(o));
+  else download(base+".csv","text/csv;charset=utf-8",toCSV(o)); }
+return {SPEC,allSel,build,pick,toCSV,toXML,save};
+})();
 (function(){
 const host=document.getElementById("rb"); if(!host) return;
 const root=window.SITE_ROOT||"../";
@@ -113,11 +195,30 @@ cv.addEventListener("mouseleave",()=>{ if(hov&&hov.src==="cv") setHov(null); });
 cv.addEventListener("click",()=>{ if(hov&&hov.kind==="item"){ const i=hov.i; pinned.has(i)?pinned.delete(i):pinned.add(i); draw(); update(); } });
 $("rb-step").oninput=e=>setStep(+e.target.value);
 $("rb-n").onchange=()=>load($("rb-n").value); $("rb-pl").onclick=()=>load(N-1); $("rb-nl").onclick=()=>load(N+1);
+// ---------- bảng chọn trường xuất ----------
+const EX=window.RBEXPORT, EXKEY="tidyroom-export-fields";
+let exSel=(()=>{ try{ const v=JSON.parse(localStorage.getItem(EXKEY)); if(v&&typeof v==="object") return v; }catch(e){} return EX.allSel(); })();
+function exRender(){ const pnl=$("rb-exppanel");
+  pnl.innerHTML=EX.SPEC.map(([g,lab,fs])=>{ const on=exSel[g]||[]; const all=fs.every(f=>on.includes(f[0])), some=fs.some(f=>on.includes(f[0]));
+    return `<fieldset><legend><label><input type="checkbox" data-g="${g}" class="grp"${all?" checked":""}${!all&&some?" data-mixed=1":""}> ${esc(lab)}</label></legend><div class="fs">`+
+      fs.map(([k,l])=>`<label><input type="checkbox" data-g="${g}" data-k="${k}"${on.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")+`</div></fieldset>`; }).join("")+
+    `<div class="act"><span>Tải về:</span><button data-fmt="csv">CSV</button><button data-fmt="json">JSON</button><button data-fmt="xml">XML</button>`+
+    `<a data-all="1">chọn tất cả</a><a data-all="0">bỏ hết</a><span class="muted">Luôn có số level, số box, index món. Trạng thái theo lượt đang xem.</span></div>`;
+  pnl.querySelectorAll("input.grp").forEach(c=>{ if(c.dataset.mixed) c.indeterminate=true; });
+  pnl.querySelectorAll("input").forEach(c=>c.onchange=()=>{ const g=c.dataset.g, fs=EX.SPEC.find(x=>x[0]===g)[2].map(f=>f[0]);
+    if(c.classList.contains("grp")) exSel[g]=c.checked?fs.slice():[];
+    else { const set=new Set(exSel[g]||[]); c.checked?set.add(c.dataset.k):set.delete(c.dataset.k); exSel[g]=fs.filter(k=>set.has(k)); }
+    try{ localStorage.setItem(EXKEY,JSON.stringify(exSel)); }catch(e){} exRender(); });
+  pnl.querySelectorAll("a[data-all]").forEach(a=>a.onclick=()=>{ exSel=a.dataset.all==="1"?EX.allSel():{level:[],box:[],item:[],topic:[]};
+    try{ localStorage.setItem(EXKEY,JSON.stringify(exSel)); }catch(e){} exRender(); });
+  pnl.querySelectorAll("button[data-fmt]").forEach(b=>b.onclick=()=>{ if(L) EX.save(L,P,b.dataset.fmt,exSel); }); }
+$("rb-expbtn").onclick=e=>{ e.stopPropagation(); const pnl=$("rb-exppanel"); if(pnl.hidden) exRender(); pnl.hidden=!pnl.hidden; };
+document.addEventListener("click",e=>{ const pnl=$("rb-exppanel"); if(!pnl.hidden && !pnl.contains(e.target) && e.target.id!=="rb-expbtn") pnl.hidden=true; });
 $("rb-ov").onchange=draw; $("rb-q").oninput=update; $("rb-st").onchange=update; $("rb-unpin").onclick=()=>{ pinned=new Set(); draw(); update(); info(); };
-// #bl3 (level), #bl3s120 (lượt), #bl3h55 (rê vào món 55), #bl3x4 (rê vào box 5)
-function start(){ if(started) return; started=true; const hm=location.hash.match(/^#[mb]?l(\d+)(?:s(\d+))?(?:h(\d+))?(?:x(\d+))?/)||[];
+// #bl3 (level), #bl3s120 (lượt), #bl3h55 (rê vào món 55), #bl3x4 (rê vào box 5), thêm e ở cuối = mở bảng xuất
+function start(){ if(started) return; started=true; const h0=location.hash; const hm=location.hash.match(/^#[mb]?l(\d+)(?:s(\d+))?(?:h(\d+))?(?:x(\d+))?/)||[];
   load(hm[1]?+hm[1]:(window.RP_CUR||3)).then(()=>{ if(hm[2]) setStep(+hm[2]); if(hm[3]) setHov({kind:"item",i:+hm[3],items:[+hm[3]],color:C_ITEM});
-    if(hm[4]) setHov({kind:"box",k:+hm[4],items:byBox[+hm[4]]||[],color:C_BOX}); }); }
+    if(hm[4]) setHov({kind:"box",k:+hm[4],items:byBox[+hm[4]]||[],color:C_BOX}); if(/e$/.test(h0)){ exRender(); $("rb-exppanel").hidden=false; } }); }
 document.addEventListener("rp-tab",e=>{ if(e.detail!=="c") return; if(!started) start(); else if(window.RP_CUR && window.RP_CUR!==N) load(window.RP_CUR); else history.replaceState(null,"","#bl"+N); });
 if(isOn()) start();
 })();
